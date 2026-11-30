@@ -40,8 +40,35 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-11-27",
+  "last_updated": "2026-11-30",
   "items": [
+    {
+      "id": "2026-11-26-q-dir-desktopok-tampered-downloads",
+      "date": "2026-11-26",
+      "kind": "problem",
+      "category": "security",
+      "status": "reported",
+      "headline": "Q-Dir and DesktopOK downloads from their official site were tampered with to install malware",
+      "summary": "Security firm AhnLab found installers for the free Windows tools Q-Dir and DesktopOK on the official SoftwareOK site that also install remote-control malware while the real program runs. It names Q-Dir 12.83, 12.84 and 12.85 and DesktopOK 12.82 and 12.85, and saw signs that updating an existing copy could bring it too. How the files were swapped is not known.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "AhnLab ASEC",
+          "url": "https://asec.ahnlab.com/en/96827/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html"
+        },
+        {
+          "name": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/business/2026/11/28/malware-found-in-downloads-from-official-q-dir-desktopok"
+        }
+      ],
+      "audience": "Anyone who recently installed or updated Q-Dir or DesktopOK. Other PCs are not affected.",
+      "action": "If you recently installed or updated either tool, run a full antivirus scan, since removing the program alone may leave the malware behind, then change your passwords from another device.",
+      "expires": "2026-12-26"
+    },
     {
       "id": "2026-11-25-1password-account-data-breach",
       "date": "2026-11-25",
@@ -64,6 +91,33 @@
       "audience": "Anyone with a 1Password account. The PC itself is not affected.",
       "action": "Nothing to change in your account. Be wary of unexpected emails about 1Password, such as invitations or account recovery you did not ask for.",
       "expires": "2026-12-05"
+    },
+    {
+      "id": "2026-11-24-microsoft-store-vinci-rat",
+      "date": "2026-11-24",
+      "kind": "problem",
+      "category": "security",
+      "status": "reported",
+      "headline": "Fake Snipping Tool downloads led to a Microsoft Store app that gave attackers control of the PC",
+      "summary": "Security firm eSentire says a fake Snipping Tool site sent people to an app called Setup Assistant in the Microsoft Store, which then installed remote-control malware. Addresses posing as Roblox and Microsoft Teams downloads were found on the same domain. The Hacker News reports the app is no longer in the Store.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "eSentire",
+          "url": "https://www.esentire.com/blog/vinci-rat-lives-in-the-microsoft-store"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html"
+        },
+        {
+          "name": "Cybernews",
+          "url": "https://cybernews.com/security/malware-found-on-microsoft-store-vinci-rat-trojan/"
+        }
+      ],
+      "audience": "Anyone who installed an app called Setup Assistant from ETPS Ltd, or a Snipping Tool from a download site. Other PCs are not affected.",
+      "action": "Snipping Tool already comes with Windows 11. If you installed Setup Assistant, remove it, run a full antivirus scan and change your passwords from another device.",
+      "expires": "2026-12-24"
     },
     {
       "id": "2026-11-21-fake-gta-vi-pc-client-stealer",
@@ -198,6 +252,21 @@
         ]
       },
       "expires": "2026-12-18"
+    },
+    {
+      "id": "2026-11-18-windows-11-26h2-automatic-rollout",
+      "date": "2026-11-18",
+      "kind": "release",
+      "headline": "Windows 11 version 26H2 now starts installing by itself on home PCs running 24H2 or 25H2",
+      "summary": "Microsoft says it began gradually delivering Windows 11 version 26H2 automatically on November 18, starting with PCs on 24H2 and 25H2 that no IT department manages. Until then it arrived only for people who checked for updates themselves. Microsoft describes the install as fast.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "Microsoft Windows release health",
+          "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2"
+        }
+      ],
+      "expires": "2026-12-02"
     },
     {
       "id": "2026-11-17-chrome-158-security-fixes",
