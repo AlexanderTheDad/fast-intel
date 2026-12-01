@@ -40,8 +40,54 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "items": [
+    {
+      "id": "2026-12-01-fake-game-cheats-hugging-face-github",
+      "date": "2026-12-01",
+      "kind": "problem",
+      "category": "security",
+      "status": "reported",
+      "headline": "Thousands of fake game cheat pages on Hugging Face and GitHub lead to password-stealing malware",
+      "summary": "Security firm JFrog found 3,501 Hugging Face pages tied to 1,559 GitHub repositories promoting supposed game cheats and tools. The one it followed, a Roblox script, led to a Windows program built to take browser passwords, cookies, Steam and Roblox sessions and screenshots. Hugging Face has disabled its pages, JFrog says. How many people were hit is not known.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "JFrog Security Research",
+          "url": "https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
+        }
+      ],
+      "audience": "Anyone who ran a game cheat, script or bot from such a page, or pasted a command it gave. Other PCs are not affected.",
+      "action": "Never paste commands a website asks you to run. If you ran one, scan the PC, then change your passwords, sign out of all sessions and turn on two-factor sign-in from a different device.",
+      "expires": "2026-12-31"
+    },
+    {
+      "id": "2026-11-28-jagex-runescape-account-breach",
+      "date": "2026-11-28",
+      "kind": "problem",
+      "category": "security",
+      "status": "confirmed",
+      "headline": "RuneScape maker Jagex says player emails were exposed and hashed passwords may have been",
+      "summary": "Jagex says it found unauthorized access to its systems on November 28, that email addresses were exposed and that hashed passwords and authenticator token information may have been. It took logins offline for about 16 hours and reset every authenticator. It says early findings show no payment details or game information were exposed, and that the incident is contained.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "Jagex",
+          "url": "https://secure.runescape.com/m=news/a=97/november-28-downtime"
+        },
+        {
+          "name": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/"
+        }
+      ],
+      "audience": "Anyone with a Jagex account for RuneScape or Old School RuneScape. The PC itself is not affected.",
+      "action": "Change your Jagex password, and any other account that used the same one, then set up your authenticator again. Be wary of emails about your account.",
+      "expires": "2026-12-08"
+    },
     {
       "id": "2026-11-26-q-dir-desktopok-tampered-downloads",
       "date": "2026-11-26",
