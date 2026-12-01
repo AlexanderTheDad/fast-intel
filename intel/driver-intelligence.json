@@ -102,7 +102,7 @@
     "advanced_shader_delivery holds Microsoft's published driver minimums for one Hold bullet."
   ],
 
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
 
   "security_advisories": {
     "_comment": [
@@ -225,9 +225,9 @@
       "fortnite": {
         "recommended": "610.47",
         "latest_tested": "610.47",
-        "latest_known": "621.40",
-        "latest_known_released": "2026-11-24",
-        "latest_known_reports": "NVIDIA lists no open issues for this release, and it fixes the constant writes to the system drive that 621.14 and 621.24 caused, even with the PC idle. Users with RTX 50, RTX 40 and RTX 30 cards report black screens, flickering and monitors losing their signal, some at every boot; NVIDIA has not confirmed it.",
+        "latest_known": "621.47",
+        "latest_known_released": "2026-12-01",
+        "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. The black screens and lost monitor signal users reported on 621.40 are not in its list of fixes, and NVIDIA has not confirmed them. No pattern of reports against this release yet.",
         "fallback": { "version": "595.97", "why": "the last driver before the 610 branch jump" },
         "avoid": ["610.74"],
         "notes": {
@@ -241,9 +241,9 @@
       "fortnite": {
         "recommended": "610.47",
         "latest_tested": "610.47",
-        "latest_known": "621.40",
-        "latest_known_released": "2026-11-24",
-        "latest_known_reports": "NVIDIA lists no open issues for this release, and it fixes the constant writes to the system drive that 621.14 and 621.24 caused, even with the PC idle. Users with RTX 50, RTX 40 and RTX 30 cards report black screens, flickering and monitors losing their signal, some at every boot; NVIDIA has not confirmed it.",
+        "latest_known": "621.47",
+        "latest_known_released": "2026-12-01",
+        "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. The black screens and lost monitor signal users reported on 621.40 are not in its list of fixes, and NVIDIA has not confirmed them. No pattern of reports against this release yet.",
         "fallback": { "version": "595.97", "why": "the last driver before the 610 branch jump" },
         "avoid": ["610.74", "546.01"],
         "notes": {
@@ -258,9 +258,9 @@
       "fortnite": {
         "recommended": "610.47",
         "latest_tested": "610.47",
-        "latest_known": "621.40",
-        "latest_known_released": "2026-11-24",
-        "latest_known_reports": "NVIDIA lists no open issues for this release, and it fixes the constant writes to the system drive that 621.14 and 621.24 caused, even with the PC idle. Users with RTX 50, RTX 40 and RTX 30 cards report black screens, flickering and monitors losing their signal, some at every boot; NVIDIA has not confirmed it.",
+        "latest_known": "621.47",
+        "latest_known_released": "2026-12-01",
+        "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. The black screens and lost monitor signal users reported on 621.40 are not in its list of fixes, and NVIDIA has not confirmed them. No pattern of reports against this release yet.",
         "fallback": { "version": "595.97", "why": "the last driver before the 610 branch jump" },
         "avoid": ["610.74", "546.01", "537.58"],
         "notes": {
@@ -276,9 +276,9 @@
       "fortnite": {
         "recommended": "610.47",
         "latest_tested": "610.47",
-        "latest_known": "621.40",
-        "latest_known_released": "2026-11-24",
-        "latest_known_reports": "NVIDIA lists no open issues for this release, and it fixes the constant writes to the system drive that 621.14 and 621.24 caused, even with the PC idle. Users with RTX 50, RTX 40 and RTX 30 cards report black screens, flickering and monitors losing their signal, some at every boot; NVIDIA has not confirmed it.",
+        "latest_known": "621.47",
+        "latest_known_released": "2026-12-01",
+        "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. The black screens and lost monitor signal users reported on 621.40 are not in its list of fixes, and NVIDIA has not confirmed them. No pattern of reports against this release yet.",
         "fallback": { "version": "595.97", "why": "the last driver before the 610 branch jump" },
         "avoid": ["610.74", "546.01"],
         "notes": {
@@ -293,9 +293,9 @@
       "fortnite": {
         "recommended": "610.47",
         "latest_tested": "610.47",
-        "latest_known": "621.40",
-        "latest_known_released": "2026-11-24",
-        "latest_known_reports": "NVIDIA lists no open issues for this release, and it fixes the constant writes to the system drive that 621.14 and 621.24 caused, even with the PC idle. Users with RTX 50, RTX 40 and RTX 30 cards report black screens, flickering and monitors losing their signal, some at every boot; NVIDIA has not confirmed it.",
+        "latest_known": "621.47",
+        "latest_known_released": "2026-12-01",
+        "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. The black screens and lost monitor signal users reported on 621.40 are not in its list of fixes, and NVIDIA has not confirmed them. No pattern of reports against this release yet.",
         "fallback": { "version": "595.97", "why": "the last driver before the 610 branch jump" },
         "avoid": ["610.74"],
         "notes": {
