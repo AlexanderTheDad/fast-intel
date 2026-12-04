@@ -40,7 +40,7 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-04",
   "items": [
     {
       "id": "2026-12-01-fake-game-cheats-hugging-face-github",
@@ -300,33 +300,22 @@
       "expires": "2026-12-18"
     },
     {
-      "id": "2026-11-18-windows-11-26h2-automatic-rollout",
-      "date": "2026-11-18",
-      "kind": "release",
-      "headline": "Windows 11 version 26H2 now starts installing by itself on home PCs running 24H2 or 25H2",
-      "summary": "Microsoft says it began gradually delivering Windows 11 version 26H2 automatically on November 18, starting with PCs on 24H2 and 25H2 that no IT department manages. Until then it arrived only for people who checked for updates themselves. Microsoft describes the install as fast.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "Microsoft Windows release health",
-          "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2"
-        }
-      ],
-      "expires": "2026-12-02"
-    },
-    {
       "id": "2026-11-17-chrome-158-security-fixes",
       "date": "2026-11-17",
       "kind": "problem",
       "category": "security",
       "status": "confirmed",
-      "headline": "Chrome 158 fixes 204 security flaws, six of them rated critical",
-      "summary": "Google's November 17 Chrome update for Windows, version 158.0.8127.36/37, fixes 204 security flaws, six rated critical, among them flaws in its graphics, audio and video handling. Google does not say any of them has been used in attacks. Chrome installs the update itself but only finishes it after a restart.",
+      "headline": "Chrome 158 fixes 204 security flaws, and a December 1 update fixes 229 more",
+      "summary": "Google's November 17 Chrome update, 158.0.8127.36/37, fixed 204 security flaws, six rated critical. A second update on December 1, 158.0.8127.107/108 for Windows, fixes 229 more, 21 rated critical, many in its graphics and JavaScript handling. Google does not say any of them has been used in attacks. Chrome installs updates itself but only finishes them after a restart.",
       "applies": [],
       "sources": [
         {
           "name": "Chrome Releases",
           "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01699533288.html"
+        },
+        {
+          "name": "Chrome Releases, December 1",
+          "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
         },
         {
           "name": "SecurityWeek",
