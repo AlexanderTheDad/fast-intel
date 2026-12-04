@@ -102,7 +102,7 @@
     "advanced_shader_delivery holds Microsoft's published driver minimums for one Hold bullet."
   ],
 
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-04",
 
   "security_advisories": {
     "_comment": [
@@ -387,8 +387,8 @@
     ],
     "amd": {
       "package_name": "AMD Chipset Software",
-      "latest_known": "8.09.28.1124",
-      "latest_known_released": "2026-10-21",
+      "latest_known": "8.11.26.148",
+      "latest_known_released": "2026-12-03",
       "latest_known_reports": "AMD lists one itself: the Ryzen provisioning package occasionally fails to install or upgrade. Nothing has been reported against it in the field yet.",
       "download_url": "https://www.amd.com/en/support/download/drivers.html"
     }
