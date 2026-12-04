@@ -43,6 +43,27 @@
   "last_updated": "2026-12-04",
   "items": [
     {
+      "id": "2026-12-02-windows-pxhlpa64-driver-no-boot",
+      "date": "2026-12-02",
+      "kind": "problem",
+      "category": "stability",
+      "status": "confirmed",
+      "headline": "Old disc-burning software can stop Windows from starting after the November 2026 updates",
+      "summary": "Microsoft confirms that since the November 10 updates some PCs restart over and over, stop at the Windows logo or open the recovery screen. It happens when virtualization-based security (VBS) is on and the PxHlpa64.sys driver is version 3.1.16 or older; that driver comes with Adobe Photoshop Elements 9 and older Roxio, Corel or Sonic disc-burning software.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "Windows release health, Windows 11 25H2",
+          "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2"
+        },
+        {
+          "name": "Windows release health, Windows 11 24H2",
+          "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2"
+        }
+      ],
+      "expires": "2027-01-01"
+    },
+    {
       "id": "2026-12-01-fake-game-cheats-hugging-face-github",
       "date": "2026-12-01",
       "kind": "problem",
