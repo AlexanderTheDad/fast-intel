@@ -40,7 +40,7 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "items": [
     {
       "id": "2026-12-02-windows-pxhlpa64-driver-no-boot",
@@ -442,33 +442,6 @@
       "audience": "Every Windows PC with the Paint app whose copy has not yet updated from the Microsoft Store. Attacks have not been seen.",
       "action": "Open the Microsoft Store, go to Downloads and select Get updates so Paint installs its newest version.",
       "expires": "2026-12-06"
-    },
-    {
-      "id": "2026-11-04-nikke-pc-launcher-malware",
-      "date": "2026-11-04",
-      "kind": "problem",
-      "category": "security",
-      "status": "confirmed",
-      "headline": "The NIKKE PC launcher was tampered with and served malware to players for weeks",
-      "summary": "Level Infinite says a third party altered script files in the PC launcher for Goddess of Victory: NIKKE, and it shipped a fixed client on November 4. Researchers say the altered files, changed from late September, installed a remote-access tool that can take NIKKE logins, saved browser passwords and crypto wallet data. Only the PC launcher is named; the phone versions are not.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/nikke-pc-game-launcher-hacked-to-spread-remote-access-data-stealing-malware/"
-        },
-        {
-          "name": "Game8",
-          "url": "https://game8.co/articles/latest/nikke-pc-launcher-files-were-reportedly-compromised-for-over-a-month-to-spread-malware"
-        },
-        {
-          "name": "NIKKE official statement",
-          "url": "https://x.com/NIKKE_en/status/2117817602659770434"
-        }
-      ],
-      "audience": "Anyone who opened the NIKKE PC launcher from late September to November 4. A PC without NIKKE is not affected.",
-      "action": "Update the NIKKE launcher and run a full antivirus scan. If you played in that window, change your NIKKE, email and browser-saved passwords from another device.",
-      "expires": "2026-12-04"
     }
   ]
 }
