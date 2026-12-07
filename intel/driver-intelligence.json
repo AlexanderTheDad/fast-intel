@@ -102,7 +102,7 @@
     "advanced_shader_delivery holds Microsoft's published driver minimums for one Hold bullet."
   ],
 
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-07",
 
   "security_advisories": {
     "_comment": [
@@ -227,7 +227,7 @@
         "latest_tested": "610.47",
         "latest_known": "621.47",
         "latest_known_released": "2026-12-01",
-        "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. The black screens and lost monitor signal users reported on 621.40 are not in its list of fixes, and NVIDIA has not confirmed them. No pattern of reports against this release yet.",
+        "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. Users on NVIDIA's own forum, covered by several outlets, report black screens that need a hard reboot, crashes with ray tracing or DLSS on in some games, and Unreal Engine 5 games crashing at startup; NVIDIA has not confirmed them.",
         "fallback": { "version": "595.97", "why": "the last driver before the 610 branch jump" },
         "avoid": ["610.74"],
         "notes": {
@@ -243,7 +243,7 @@
         "latest_tested": "610.47",
         "latest_known": "621.47",
         "latest_known_released": "2026-12-01",
-        "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. The black screens and lost monitor signal users reported on 621.40 are not in its list of fixes, and NVIDIA has not confirmed them. No pattern of reports against this release yet.",
+        "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. Users on NVIDIA's own forum, covered by several outlets, report black screens that need a hard reboot, crashes with ray tracing or DLSS on in some games, and Unreal Engine 5 games crashing at startup; NVIDIA has not confirmed them.",
         "fallback": { "version": "595.97", "why": "the last driver before the 610 branch jump" },
         "avoid": ["610.74", "546.01"],
         "notes": {
@@ -260,7 +260,7 @@
         "latest_tested": "610.47",
         "latest_known": "621.47",
         "latest_known_released": "2026-12-01",
-        "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. The black screens and lost monitor signal users reported on 621.40 are not in its list of fixes, and NVIDIA has not confirmed them. No pattern of reports against this release yet.",
+        "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. Users on NVIDIA's own forum, covered by several outlets, report black screens that need a hard reboot, crashes with ray tracing or DLSS on in some games, and Unreal Engine 5 games crashing at startup; NVIDIA has not confirmed them.",
         "fallback": { "version": "595.97", "why": "the last driver before the 610 branch jump" },
         "avoid": ["610.74", "546.01", "537.58"],
         "notes": {
@@ -278,7 +278,7 @@
         "latest_tested": "610.47",
         "latest_known": "621.47",
         "latest_known_released": "2026-12-01",
-        "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. The black screens and lost monitor signal users reported on 621.40 are not in its list of fixes, and NVIDIA has not confirmed them. No pattern of reports against this release yet.",
+        "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. Users on NVIDIA's own forum, covered by several outlets, report black screens that need a hard reboot, crashes with ray tracing or DLSS on in some games, and Unreal Engine 5 games crashing at startup; NVIDIA has not confirmed them.",
         "fallback": { "version": "595.97", "why": "the last driver before the 610 branch jump" },
         "avoid": ["610.74", "546.01"],
         "notes": {
@@ -295,7 +295,7 @@
         "latest_tested": "610.47",
         "latest_known": "621.47",
         "latest_known_released": "2026-12-01",
-        "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. The black screens and lost monitor signal users reported on 621.40 are not in its list of fixes, and NVIDIA has not confirmed them. No pattern of reports against this release yet.",
+        "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. Users on NVIDIA's own forum, covered by several outlets, report black screens that need a hard reboot and Unreal Engine 5 games crashing at startup; NVIDIA has not confirmed them.",
         "fallback": { "version": "595.97", "why": "the last driver before the 610 branch jump" },
         "avoid": ["610.74"],
         "notes": {
