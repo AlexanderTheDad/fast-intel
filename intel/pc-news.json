@@ -40,7 +40,7 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-07",
   "items": [
     {
       "id": "2026-12-02-windows-pxhlpa64-driver-no-boot",
@@ -137,29 +137,6 @@
       "expires": "2026-12-26"
     },
     {
-      "id": "2026-11-25-1password-account-data-breach",
-      "date": "2026-11-25",
-      "kind": "problem",
-      "category": "security",
-      "status": "confirmed",
-      "headline": "1Password says an attacker copied names and email addresses of some customers, not vault contents",
-      "summary": "1Password says an attacker got into an employee's GitHub account on November 19 and used it to copy account records for a subset of customers, including names, email addresses and tokens from some invitation and recovery emails. It says passwords, vault items and the keys that protect them were never reached, and its apps are working normally.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "1Password",
-          "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
-        },
-        {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html"
-        }
-      ],
-      "audience": "Anyone with a 1Password account. The PC itself is not affected.",
-      "action": "Nothing to change in your account. Be wary of unexpected emails about 1Password, such as invitations or account recovery you did not ask for.",
-      "expires": "2026-12-05"
-    },
-    {
       "id": "2026-11-24-microsoft-store-vinci-rat",
       "date": "2026-11-24",
       "kind": "problem",
@@ -212,27 +189,6 @@
       "audience": "Anyone who downloaded or ran a GTA VI PC or cloud client, or pasted a command from such a site. Other PCs are not affected.",
       "action": "Never paste commands a website asks you to run. If you ran it, scan the PC, then change your passwords and turn on two-factor sign-in from a different device.",
       "expires": "2026-12-21"
-    },
-    {
-      "id": "2026-11-20-obs-33-0-2",
-      "date": "2026-11-20",
-      "kind": "release",
-      "headline": "OBS Studio 33.0.2 and 33.0.3 fix a batch of crashes, including a startup crash on some older CPUs",
-      "summary": "OBS Studio 33.0.2 fixes several crashes, including a browser related startup crash and virtual camera crashes on Windows, makes controller input in browser sources keep working when OBS is in the background, and turns on WebGPU for browser sources. 33.0.3, out November 22, fixes the crash at startup on certain older processors that 33.0.2 brought.",
-      "applies": [
-        "app:obs"
-      ],
-      "sources": [
-        {
-          "name": "OBS Studio on GitHub",
-          "url": "https://github.com/obsproject/obs-studio/releases/tag/33.0.2"
-        },
-        {
-          "name": "OBS Studio 33.0.3 on GitHub",
-          "url": "https://github.com/obsproject/obs-studio/releases/tag/33.0.3"
-        }
-      ],
-      "expires": "2026-12-06"
     },
     {
       "id": "2026-11-19-windows-fastunlock-lock-screen",
@@ -419,29 +375,6 @@
       "audience": "Anyone who uses Google Chrome on a PC and has not restarted it since the update arrived.",
       "action": "Keep your browser updated: open Chrome's menu, Help, About Google Chrome, and select Relaunch if it asks.",
       "expires": "2026-12-09"
-    },
-    {
-      "id": "2026-11-06-windows-paint-network-flaw",
-      "date": "2026-11-06",
-      "kind": "problem",
-      "category": "security",
-      "status": "confirmed",
-      "headline": "A Windows Paint flaw could let an attacker run code over a network, and its fix comes from the Store",
-      "summary": "Microsoft rates CVE-2026-83844, a flaw in the Paint app, at 8.1 out of 10: an attacker could run code on a PC over a network without signing in, though Microsoft says an attack is hard to pull off and none has been seen. The Hacker News reports the fixed Paint build, 11.2609.401.0, arrives through the Microsoft Store, not Windows Update.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "Microsoft Security Response Center",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83844"
-        },
-        {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/microsoft-paint-rce-fix-now-available.html"
-        }
-      ],
-      "audience": "Every Windows PC with the Paint app whose copy has not yet updated from the Microsoft Store. Attacks have not been seen.",
-      "action": "Open the Microsoft Store, go to Downloads and select Get updates so Paint installs its newest version.",
-      "expires": "2026-12-06"
     }
   ]
 }
