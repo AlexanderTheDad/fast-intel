@@ -40,8 +40,25 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "items": [
+    {
+      "id": "2026-12-05-fortnite-infinite-season",
+      "date": "2026-12-05",
+      "kind": "release",
+      "headline": "Fortnite's new season, Fortnite Infinite, brings the Barrier Bay map and a first-person mode",
+      "summary": "Epic's December 5 update starts a new Fortnite era on a new map, Barrier Bay. Winning a match now carries your loadout straight into another live match, the Storm can split the map into separate safe zones, and a first-person Zero Build mode arrives for a limited time.",
+      "applies": [
+        "game:fortnite"
+      ],
+      "sources": [
+        {
+          "name": "Fortnite news",
+          "url": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning"
+        }
+      ],
+      "expires": "2026-12-19"
+    },
     {
       "id": "2026-12-02-windows-pxhlpa64-driver-no-boot",
       "date": "2026-12-02",
