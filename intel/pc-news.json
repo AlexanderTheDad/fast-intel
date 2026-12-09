@@ -40,8 +40,35 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "items": [
+    {
+      "id": "2026-12-08-chrome-159-firefox-162-security-fixes",
+      "date": "2026-12-08",
+      "kind": "problem",
+      "category": "security",
+      "status": "confirmed",
+      "headline": "Chrome 159 and Firefox 162 fix close to 400 security flaws between them",
+      "summary": "Google's December 8 Chrome update, 159.0.8154.58/.59 for Windows, fixes more than 270 security flaws, six rated critical. Firefox 162, out the same day, fixes 114. Neither Google nor Mozilla says any of them has been used in attacks. Both browsers update themselves but only finish after a restart.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "Chrome Releases",
+          "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
+        },
+        {
+          "name": "Mozilla security advisory, Firefox 162",
+          "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-136/"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/"
+        }
+      ],
+      "audience": "Anyone who uses Chrome or Firefox on a PC and has not restarted the browser since the update arrived.",
+      "action": "Keep your browser updated: restart Chrome or Firefox if it asks.",
+      "expires": "2026-12-18"
+    },
     {
       "id": "2026-12-05-fortnite-infinite-season",
       "date": "2026-12-05",
@@ -60,13 +87,28 @@
       "expires": "2026-12-19"
     },
     {
+      "id": "2026-12-04-presentmon-2-6-1",
+      "date": "2026-12-04",
+      "kind": "release",
+      "headline": "PresentMon 2.6.1 stops its background service polling while nothing is being measured",
+      "summary": "Intel's frame-time capture tool now leaves its service asleep until a capture starts, instead of waking every 100 to 250 ms, matches GPU sensor readings to the right card more carefully on PCs with more than one GPU, and no longer flashes a console window during install.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "PresentMon releases",
+          "url": "https://github.com/GameTechDev/PresentMon/releases/tag/v2.6.1"
+        }
+      ],
+      "expires": "2026-12-18"
+    },
+    {
       "id": "2026-12-02-windows-pxhlpa64-driver-no-boot",
       "date": "2026-12-02",
       "kind": "problem",
       "category": "stability",
       "status": "confirmed",
       "headline": "Old disc-burning software can stop Windows from starting after the November 2026 updates",
-      "summary": "Microsoft confirms that since the November 10 updates some PCs restart over and over, stop at the Windows logo or open the recovery screen. It happens when virtualization-based security (VBS) is on and the PxHlpa64.sys driver is version 3.1.16 or older; that driver comes with Adobe Photoshop Elements 9 and older Roxio, Corel or Sonic disc-burning software.",
+      "summary": "Microsoft confirms that since the November 10 updates some PCs restart over and over, stop at the Windows logo or open the recovery screen when virtualization-based security (VBS) is on and the PxHlpa64.sys driver is version 3.1.16 or older, which comes with older Roxio, Corel, Sonic or Photoshop Elements software. Microsoft's December 8 update fixes it.",
       "applies": [],
       "sources": [
         {
@@ -76,9 +118,20 @@
         {
           "name": "Windows release health, Windows 11 24H2",
           "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2"
+        },
+        {
+          "name": "Microsoft Support, KB5135566",
+          "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update"
         }
       ],
-      "expires": "2027-01-01"
+      "expires": "2027-01-01",
+      "fixed_in": {
+        "windows_builds": [
+          "26100.10248",
+          "26200.10248",
+          "26300.10248"
+        ]
+      }
     },
     {
       "id": "2026-12-01-fake-game-cheats-hugging-face-github",
@@ -102,29 +155,6 @@
       "audience": "Anyone who ran a game cheat, script or bot from such a page, or pasted a command it gave. Other PCs are not affected.",
       "action": "Never paste commands a website asks you to run. If you ran one, scan the PC, then change your passwords, sign out of all sessions and turn on two-factor sign-in from a different device.",
       "expires": "2026-12-31"
-    },
-    {
-      "id": "2026-11-28-jagex-runescape-account-breach",
-      "date": "2026-11-28",
-      "kind": "problem",
-      "category": "security",
-      "status": "confirmed",
-      "headline": "RuneScape maker Jagex says player emails were exposed and hashed passwords may have been",
-      "summary": "Jagex says it found unauthorized access to its systems on November 28, that email addresses were exposed and that hashed passwords and authenticator token information may have been. It took logins offline for about 16 hours and reset every authenticator. It says early findings show no payment details or game information were exposed, and that the incident is contained.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "Jagex",
-          "url": "https://secure.runescape.com/m=news/a=97/november-28-downtime"
-        },
-        {
-          "name": "Help Net Security",
-          "url": "https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/"
-        }
-      ],
-      "audience": "Anyone with a Jagex account for RuneScape or Old School RuneScape. The PC itself is not affected.",
-      "action": "Change your Jagex password, and any other account that used the same one, then set up your authenticator again. Be wary of emails about your account.",
-      "expires": "2026-12-08"
     },
     {
       "id": "2026-11-26-q-dir-desktopok-tampered-downloads",
@@ -214,7 +244,7 @@
       "category": "security",
       "status": "reported",
       "headline": "A new Windows lock screen bypass lets someone holding a locked PC run programs on it",
-      "summary": "Two outlets report that a researcher posted a method on November 19, called FastUnlock, that uses Narrator on the lock screen to run programs in a limited account without signing in, and a security firm says it works. It needs hands on the PC and a Microsoft account on it. Microsoft has not released a fix, and no attacks using it have been reported.",
+      "summary": "Two outlets report that a researcher posted a method on November 19, called FastUnlock, that uses Narrator on the lock screen to run programs without signing in. It needs hands on the PC and a Microsoft account on it. Microsoft's December 8 updates fix a Narrator lock screen bypass that was public before the fix, CVE-2026-135312; Microsoft does not say whether it is FastUnlock.",
       "applies": [],
       "sources": [
         {
@@ -224,10 +254,14 @@
         {
           "name": "Security Affairs",
           "url": "https://securityaffairs.com/203537/hacking/chaotic-eclipse-releases-fastunlock-a-new-windows-zero-day-vulnerability.html"
+        },
+        {
+          "name": "Microsoft Security Response Center, CVE-2026-135312",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135312"
         }
       ],
       "audience": "Windows PCs signed in with a Microsoft account that a stranger can get their hands on, such as a laptop. Nobody can use it over the internet, so a gaming PC at home is at low risk.",
-      "action": "Keep Windows updated so the fix arrives when Microsoft ships it, and do not leave a laptop where others can reach it.",
+      "action": "Keep Windows updated, and do not leave a laptop where others can reach it.",
       "expires": "2026-12-19"
     },
     {
