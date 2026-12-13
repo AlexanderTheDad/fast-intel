@@ -40,8 +40,129 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-13",
   "items": [
+    {
+      "id": "2026-12-11-windows-task-manager-cpu-speed",
+      "date": "2026-12-11",
+      "kind": "problem",
+      "category": "performance",
+      "status": "confirmed",
+      "headline": "Task Manager can show the CPU stuck at base speed after recent Windows 11 updates",
+      "summary": "Microsoft confirms that since its November 19 preview update (KB5132057) some Windows 11 PCs show the processor at its base clock, or at a fixed low value, in Task Manager. Only the number shown is wrong: Microsoft says the processor's real speed and performance are not affected, and other monitoring tools may still read it correctly. A fix is planned for a future update.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "Windows release health, Windows 11 26H2",
+          "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2"
+        },
+        {
+          "name": "TechPowerUp",
+          "url": "https://www.techpowerup.com/355761/windows-11-update-freezes-task-manager-cpu-clocks"
+        }
+      ],
+      "expires": "2027-01-10"
+    },
+    {
+      "id": "2026-12-11-eve-online-account-data-breach",
+      "date": "2026-12-11",
+      "kind": "problem",
+      "category": "security",
+      "status": "confirmed",
+      "headline": "EVE Online breach exposes account emails and can link characters to the players behind them",
+      "summary": "Developer Fenris Creations, formerly CCP Games, says someone collected EVE Online and EVE Vanguard account data from December 5 until it was stopped on December 9. Emails, usernames and character names were taken for most accounts, plus real names and birth dates for some, mostly ones made before June 2019. It says passwords and payment details were not involved.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "EVE Online security update",
+          "url": "https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026"
+        }
+      ],
+      "audience": "Anyone with an EVE Online or EVE Vanguard account. The PC itself is not affected.",
+      "action": "Turn on two-factor sign-in for the EVE account and its email, change the EVE password if you use it elsewhere, and do not follow login links in messages.",
+      "expires": "2026-12-21"
+    },
+    {
+      "id": "2026-12-10-discord-phoenix-nitro-early-access",
+      "date": "2026-12-10",
+      "kind": "release",
+      "headline": "Discord's rebuilt desktop app, Phoenix, opens to Nitro members in early access",
+      "summary": "Discord has rebuilt its app in Rust and says the new version opens faster and uses a fraction of the memory and CPU of the current one, leaving more for games. Nitro members get it first on Windows, with rough edges expected and a way to switch back. It comes to everyone for free later; Discord gives no date.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "Discord support",
+          "url": "https://support.discord.com/hc/en-us/articles/45653406599575-How-to-Try-Discord-Phoenix-with-Nitro-Early-Access"
+        },
+        {
+          "name": "TechPowerUp",
+          "url": "https://www.techpowerup.com/355742/discords-rebuilt-rust-client-enters-nitro-early-access-on-desktop-and-mobile"
+        }
+      ],
+      "expires": "2026-12-24"
+    },
+    {
+      "id": "2026-12-09-nvidia-reflex-2-frame-warp",
+      "date": "2026-12-09",
+      "kind": "release",
+      "headline": "NVIDIA Reflex 2 with Frame Warp arrives, with THE FINALS as its first game",
+      "summary": "Frame Warp shifts each finished frame to match the newest mouse movement just before it is shown, so turning the camera feels more immediate on GeForce RTX cards. NVIDIA claims up to 74% lower PC latency in THE FINALS. It shortens the delay on camera movement only, not on mouse clicks.",
+      "applies": [
+        "gpu-name:RTX"
+      ],
+      "sources": [
+        {
+          "name": "NVIDIA GeForce news",
+          "url": "https://www.nvidia.com/en-us/geforce/news/reflex-2-frame-warp-available-now-in-the-finals/"
+        }
+      ],
+      "expires": "2026-12-23"
+    },
+    {
+      "id": "2026-12-08-amd-radeon-video-bios-flaws",
+      "date": "2026-12-08",
+      "kind": "problem",
+      "category": "security",
+      "status": "confirmed",
+      "headline": "AMD lists Radeon firmware flaws it does not plan to fix on RX 5000, RX 6000 and RX Vega cards",
+      "summary": "Two AMD bulletins from December 8 describe flaws in the firmware stored on Radeon cards, the most serious of which could let an attacker who already has high-level access to the PC run code on the card. For RX 7000 cards AMD points to a firmware update. For RX 5000, RX 6000 and RX Vega it lists no planned fix.",
+      "applies": [
+        "gpu-name:RX Vega",
+        "gpu-name:RX 5300",
+        "gpu-name:RX 5500",
+        "gpu-name:RX 5600",
+        "gpu-name:RX 5700",
+        "gpu-name:RX 6300",
+        "gpu-name:RX 6400",
+        "gpu-name:RX 6500",
+        "gpu-name:RX 6600",
+        "gpu-name:RX 6650",
+        "gpu-name:RX 6700",
+        "gpu-name:RX 6750",
+        "gpu-name:RX 6800",
+        "gpu-name:RX 6900",
+        "gpu-name:RX 6950",
+        "gpu-name:RX 7400",
+        "gpu-name:RX 7600",
+        "gpu-name:RX 7650",
+        "gpu-name:RX 7700",
+        "gpu-name:RX 7800",
+        "gpu-name:RX 7900"
+      ],
+      "sources": [
+        {
+          "name": "AMD bulletin AMD-SB-6023",
+          "url": "https://www.amd.com/en/resources/product-security/bulletin/amd-sb-6023.html"
+        },
+        {
+          "name": "AMD bulletin AMD-SB-6017",
+          "url": "https://www.amd.com/en/resources/product-security/bulletin/amd-sb-6017.html"
+        }
+      ],
+      "audience": "Owners of Radeon RX Vega, RX 5000, RX 6000 and RX 7000 cards. The serious flaws need an attacker who already has high-level access to the PC, so the everyday risk is low.",
+      "action": "Keep Windows and your browser updated and avoid untrusted downloads. RX 7000 owners can check their card maker's support page for a firmware update.",
+      "expires": "2027-01-07"
+    },
     {
       "id": "2026-12-08-chrome-159-firefox-162-security-fixes",
       "date": "2026-12-08",
@@ -68,6 +189,52 @@
       "audience": "Anyone who uses Chrome or Firefox on a PC and has not restarted the browser since the update arrived.",
       "action": "Keep your browser updated: restart Chrome or Firefox if it asks.",
       "expires": "2026-12-18"
+    },
+    {
+      "id": "2026-12-07-teamviewer-critical-flaw",
+      "date": "2026-12-07",
+      "kind": "problem",
+      "category": "security",
+      "status": "confirmed",
+      "headline": "A top-severity TeamViewer flaw could let an attacker run programs on a PC over the network",
+      "summary": "TeamViewer rates CVE-2026-125690 at 10 out of 10 and has released fixed versions for every supported platform, 15.84.7 on current Windows. It says it has no sign of the flaw being used in attacks. Until a PC has the fix, TeamViewer's servers only let in people who have connected to it before.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "TeamViewer bulletin TV-2026-1017",
+          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077"
+        }
+      ],
+      "audience": "PCs with TeamViewer installed, or an old TeamViewer QuickSupport file still in use. Other PCs are not affected.",
+      "action": "Update TeamViewer, or remove it if you no longer use it.",
+      "expires": "2027-01-06"
+    },
+    {
+      "id": "2026-12-07-msi-member-account-data",
+      "date": "2026-12-07",
+      "kind": "problem",
+      "category": "security",
+      "status": "confirmed",
+      "headline": "MSI is investigating suspected unauthorized access to its member account system",
+      "summary": "MSI says it detected suspected unauthorized access to its membership service, which may involve some members' data, and shut off the route it believes was used. It has not said how many people are affected or what was taken, and the investigation is still open.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "MSI statement",
+          "url": "https://www.msi.com/news/detail/MSI-Statement-Regarding-Member-Data-Security-150392"
+        },
+        {
+          "name": "Guru3D",
+          "url": "https://www.guru3d.com/story/msi-investigates-potential-customer-data-breach-after-unauthorized-account-access/"
+        }
+      ],
+      "audience": "Anyone with an MSI member account, for example to register a product. Owning MSI hardware alone does not put the PC at risk.",
+      "action": "Change your MSI account password, and change it anywhere else you used the same one.",
+      "expires": "2026-12-17"
     },
     {
       "id": "2026-12-05-fortnite-infinite-season",
