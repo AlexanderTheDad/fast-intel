@@ -40,7 +40,7 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "items": [
     {
       "id": "2026-12-11-windows-task-manager-cpu-speed",
@@ -267,6 +267,29 @@
         }
       ],
       "expires": "2026-12-18"
+    },
+    {
+      "id": "2026-12-04-gskill-website-tampered-downloads",
+      "date": "2026-12-04",
+      "kind": "problem",
+      "category": "security",
+      "status": "reported",
+      "headline": "G.SKILL's website had its software downloads swapped for malware that gives attackers access to a PC",
+      "summary": "Download links on G.SKILL's official site, including the Trident Z Lighting Control RGB tool, were changed to point at a lookalike domain serving a backdoor that starts with Windows and lets attackers run more programs. The swap happened after November 23, and G.SKILL has since pulled most downloads but has not explained what happened.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+        },
+        {
+          "name": "Guru3D",
+          "url": "https://www.guru3d.com/story/gskill-removes-software-downloads-following-suspected-website-malware-attack/"
+        }
+      ],
+      "audience": "Anyone who downloaded G.SKILL software, such as its RGB lighting or keyboard tools, from G.SKILL's website since late November. Other PCs are not affected.",
+      "action": "If you installed G.SKILL software downloaded since late November, run a full antivirus scan and change your passwords from another device.",
+      "expires": "2027-01-03"
     },
     {
       "id": "2026-12-02-windows-pxhlpa64-driver-no-boot",
