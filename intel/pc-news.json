@@ -40,7 +40,7 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-17",
   "items": [
     {
       "id": "2026-12-11-windows-task-manager-cpu-speed",
@@ -170,12 +170,16 @@
       "category": "security",
       "status": "confirmed",
       "headline": "Chrome 159 and Firefox 162 fix close to 400 security flaws between them",
-      "summary": "Google's December 8 Chrome update, 159.0.8154.58/.59 for Windows, fixes more than 270 security flaws, six rated critical. Firefox 162, out the same day, fixes 114. Neither Google nor Mozilla says any of them has been used in attacks. Both browsers update themselves but only finish after a restart.",
+      "summary": "Google's December 8 Chrome update, 159.0.8154.58/.59 for Windows, fixes more than 270 security flaws, six rated critical, and a December 17 update, 159.0.8154.112/.113, fixes 16 more, one critical. Firefox 162, out December 8, fixes 114. Neither Google nor Mozilla says any of them has been used in attacks. Both browsers update themselves but only finish after a restart.",
       "applies": [],
       "sources": [
         {
           "name": "Chrome Releases",
           "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
+        },
+        {
+          "name": "Chrome Releases, December 17",
+          "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html"
         },
         {
           "name": "Mozilla security advisory, Firefox 162",
@@ -188,7 +192,7 @@
       ],
       "audience": "Anyone who uses Chrome or Firefox on a PC and has not restarted the browser since the update arrived.",
       "action": "Keep your browser updated: restart Chrome or Firefox if it asks.",
-      "expires": "2026-12-18"
+      "expires": "2026-12-27"
     },
     {
       "id": "2026-12-07-teamviewer-critical-flaw",
