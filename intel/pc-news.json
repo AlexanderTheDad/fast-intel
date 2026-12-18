@@ -40,7 +40,7 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "items": [
     {
       "id": "2026-12-11-windows-task-manager-cpu-speed",
@@ -216,29 +216,6 @@
       "audience": "PCs with TeamViewer installed, or an old TeamViewer QuickSupport file still in use. Other PCs are not affected.",
       "action": "Update TeamViewer, or remove it if you no longer use it.",
       "expires": "2027-01-06"
-    },
-    {
-      "id": "2026-12-07-msi-member-account-data",
-      "date": "2026-12-07",
-      "kind": "problem",
-      "category": "security",
-      "status": "confirmed",
-      "headline": "MSI is investigating suspected unauthorized access to its member account system",
-      "summary": "MSI says it detected suspected unauthorized access to its membership service, which may involve some members' data, and shut off the route it believes was used. It has not said how many people are affected or what was taken, and the investigation is still open.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "MSI statement",
-          "url": "https://www.msi.com/news/detail/MSI-Statement-Regarding-Member-Data-Security-150392"
-        },
-        {
-          "name": "Guru3D",
-          "url": "https://www.guru3d.com/story/msi-investigates-potential-customer-data-breach-after-unauthorized-account-access/"
-        }
-      ],
-      "audience": "Anyone with an MSI member account, for example to register a product. Owning MSI hardware alone does not put the PC at risk.",
-      "action": "Change your MSI account password, and change it anywhere else you used the same one.",
-      "expires": "2026-12-17"
     },
     {
       "id": "2026-12-05-fortnite-infinite-season",
@@ -520,33 +497,6 @@
         ]
       },
       "expires": "2026-12-18"
-    },
-    {
-      "id": "2026-11-17-chrome-158-security-fixes",
-      "date": "2026-11-17",
-      "kind": "problem",
-      "category": "security",
-      "status": "confirmed",
-      "headline": "Chrome 158 fixes 204 security flaws, and a December 1 update fixes 229 more",
-      "summary": "Google's November 17 Chrome update, 158.0.8127.36/37, fixed 204 security flaws, six rated critical. A second update on December 1, 158.0.8127.107/108 for Windows, fixes 229 more, 21 rated critical, many in its graphics and JavaScript handling. Google does not say any of them has been used in attacks. Chrome installs updates itself but only finishes them after a restart.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "Chrome Releases",
-          "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01699533288.html"
-        },
-        {
-          "name": "Chrome Releases, December 1",
-          "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
-        },
-        {
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/chrome-158-patches-204-vulnerabilities/"
-        }
-      ],
-      "audience": "Anyone who uses Google Chrome on a PC and has not restarted it since the update arrived.",
-      "action": "Keep your browser updated: open Chrome's menu, Help, About Google Chrome, and select Relaunch if it asks.",
-      "expires": "2026-12-17"
     }
   ]
 }
