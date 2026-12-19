@@ -40,8 +40,23 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "items": [
+    {
+      "id": "2026-12-15-capframex-1-9-3",
+      "date": "2026-12-15",
+      "kind": "release",
+      "headline": "CapFrameX 1.9.3 shows which upscaler and frame generation a game is running",
+      "summary": "The frame-time capture tool now names the upscaler and frame generation in use with their versions and the measured frame generation factor, keeps its in-game overlay steady when a game switches FSR frame generation, and needs the .NET 11 Desktop Runtime before it will start.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "CapFrameX releases",
+          "url": "https://github.com/CXWorld/CapFrameX/releases/tag/v1.9.3"
+        }
+      ],
+      "expires": "2026-12-29"
+    },
     {
       "id": "2026-12-11-windows-task-manager-cpu-speed",
       "date": "2026-12-11",
@@ -235,21 +250,6 @@
       "expires": "2026-12-19"
     },
     {
-      "id": "2026-12-04-presentmon-2-6-1",
-      "date": "2026-12-04",
-      "kind": "release",
-      "headline": "PresentMon 2.6.1 stops its background service polling while nothing is being measured",
-      "summary": "Intel's frame-time capture tool now leaves its service asleep until a capture starts, instead of waking every 100 to 250 ms, matches GPU sensor readings to the right card more carefully on PCs with more than one GPU, and no longer flashes a console window during install.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "PresentMon releases",
-          "url": "https://github.com/GameTechDev/PresentMon/releases/tag/v2.6.1"
-        }
-      ],
-      "expires": "2026-12-18"
-    },
-    {
       "id": "2026-12-04-gskill-website-tampered-downloads",
       "date": "2026-12-04",
       "kind": "problem",
@@ -434,69 +434,6 @@
       "audience": "Windows PCs signed in with a Microsoft account that a stranger can get their hands on, such as a laptop. Nobody can use it over the internet, so a gaming PC at home is at low risk.",
       "action": "Keep Windows updated, and do not leave a laptop where others can reach it.",
       "expires": "2026-12-19"
-    },
-    {
-      "id": "2026-11-18-asus-armoury-crate-privilege-flaw",
-      "date": "2026-11-18",
-      "kind": "problem",
-      "category": "security",
-      "status": "confirmed",
-      "headline": "ASUS fixes an Armoury Crate flaw that could let a program on the PC take full control of it",
-      "summary": "ASUS lists Armoury Crate versions up to 6.7.2 as affected by CVE-2026-112115. BleepingComputer reports it as a high-severity flaw that lets a program or user already on the PC without admin rights trick an elevated Armoury Crate process into loading a malicious file and gain full control.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "ASUS Security Advisory",
-          "url": "https://www.asus.com/security-advisory/"
-        },
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/asus-warns-of-critical-hard-coded-key-flaw-in-control-center-express/"
-        }
-      ],
-      "audience": "PCs with ASUS Armoury Crate 6.7.2 or older installed, which ships with many ASUS motherboards, laptops and ROG devices.",
-      "action": "Update Armoury Crate to its newest version from the app's own update page or from ASUS's site.",
-      "expires": "2026-12-18"
-    },
-    {
-      "id": "2026-11-18-nvidia-621-system-drive-writes",
-      "date": "2026-11-18",
-      "kind": "problem",
-      "category": "performance",
-      "status": "confirmed",
-      "headline": "NVIDIA's 621.40 driver fixes the nonstop system drive writes seen on drivers 621.14 and 621.24",
-      "summary": "NVIDIA confirmed a bug that can make its display service write to a log file on the system drive nonstop in the background; users reported it on GeForce drivers 621.14 and 621.24, up to 30 GB an hour on some PCs. Game Ready driver 621.40, out November 24, lists the fix in NVIDIA's release notes. It first came in beta hotfix 621.35, which some users said did not stop the writes for good.",
-      "applies": [
-        "gpu:nvidia"
-      ],
-      "sources": [
-        {
-          "name": "NVIDIA 621.40 release notes",
-          "url": "https://us.download.nvidia.com/Windows/621.40/621.40-geforce-win11-x64-release-notes.pdf"
-        },
-        {
-          "name": "NVIDIA hotfix 621.35",
-          "url": "https://nvidia.custhelp.com/app/answers/detail/a_id/5940"
-        },
-        {
-          "name": "VideoCardz: hotfix 621.35",
-          "url": "https://videocardz.com/newz/nvidia-releases-geforce-621-35-hotfix-to-fix-excessive-ssd-writes"
-        },
-        {
-          "name": "VideoCardz",
-          "url": "https://videocardz.com/newz/nvidia-geforce-driver-bug-may-cause-continuous-ssd-writes-even-at-idle"
-        },
-        {
-          "name": "NVIDIA forum thread",
-          "url": "https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/592907/continuous-writing-of-gigabytes-to-ssd-to-nvtopps-/"
-        }
-      ],
-      "fixed_in": {
-        "nvidia_driver": [
-          "621.40"
-        ]
-      },
-      "expires": "2026-12-18"
     }
   ]
 }
