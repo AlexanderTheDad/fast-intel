@@ -40,7 +40,7 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "items": [
     {
       "id": "2026-12-15-capframex-1-9-3",
@@ -115,6 +115,29 @@
         }
       ],
       "expires": "2026-12-24"
+    },
+    {
+      "id": "2026-12-10-fake-gta-vi-pc-downloads-three-stealers",
+      "date": "2026-12-10",
+      "kind": "problem",
+      "category": "security",
+      "status": "reported",
+      "headline": "Fake GTA VI PC downloads and emulators spread three kinds of malware that steal logins",
+      "summary": "GTA VI has no PC version, but security firm Huntress found fake PC installers and PS5 emulators on piracy sites, YouTube, search results and GitHub copycat pages. The malware takes browser passwords and cookies, Steam and Roblox sessions and crypto wallets, and one lure asks visitors to pause Microsoft Defender and paste a PowerShell command.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "Huntress",
+          "url": "https://www.huntress.com/blog/gta-vi-malware"
+        },
+        {
+          "name": "TheStreet, via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/pc-players-hunting-missing-game-170000495.html"
+        }
+      ],
+      "audience": "Anyone who downloaded a GTA VI PC version or PS5 emulator, or pasted a command from such a page. Other PCs are not affected.",
+      "action": "Never pause your antivirus or paste commands a website asks you to run. If you ran one, scan the PC, then change your passwords and turn on two-factor sign-in from a different device.",
+      "expires": "2027-01-09"
     },
     {
       "id": "2026-12-09-nvidia-reflex-2-frame-warp",
@@ -231,23 +254,6 @@
       "audience": "PCs with TeamViewer installed, or an old TeamViewer QuickSupport file still in use. Other PCs are not affected.",
       "action": "Update TeamViewer, or remove it if you no longer use it.",
       "expires": "2027-01-06"
-    },
-    {
-      "id": "2026-12-05-fortnite-infinite-season",
-      "date": "2026-12-05",
-      "kind": "release",
-      "headline": "Fortnite's new season, Fortnite Infinite, brings the Barrier Bay map and a first-person mode",
-      "summary": "Epic's December 5 update starts a new Fortnite era on a new map, Barrier Bay. Winning a match now carries your loadout straight into another live match, the Storm can split the map into separate safe zones, and a first-person Zero Build mode arrives for a limited time.",
-      "applies": [
-        "game:fortnite"
-      ],
-      "sources": [
-        {
-          "name": "Fortnite news",
-          "url": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning"
-        }
-      ],
-      "expires": "2026-12-19"
     },
     {
       "id": "2026-12-04-gskill-website-tampered-downloads",
@@ -407,33 +413,6 @@
       "audience": "Anyone who downloaded or ran a GTA VI PC or cloud client, or pasted a command from such a site. Other PCs are not affected.",
       "action": "Never paste commands a website asks you to run. If you ran it, scan the PC, then change your passwords and turn on two-factor sign-in from a different device.",
       "expires": "2026-12-21"
-    },
-    {
-      "id": "2026-11-19-windows-fastunlock-lock-screen",
-      "date": "2026-11-19",
-      "kind": "problem",
-      "category": "security",
-      "status": "reported",
-      "headline": "A new Windows lock screen bypass lets someone holding a locked PC run programs on it",
-      "summary": "Two outlets report that a researcher posted a method on November 19, called FastUnlock, that uses Narrator on the lock screen to run programs without signing in. It needs hands on the PC and a Microsoft account on it. Microsoft's December 8 updates fix a Narrator lock screen bypass that was public before the fix, CVE-2026-135312; Microsoft does not say whether it is FastUnlock.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html"
-        },
-        {
-          "name": "Security Affairs",
-          "url": "https://securityaffairs.com/203537/hacking/chaotic-eclipse-releases-fastunlock-a-new-windows-zero-day-vulnerability.html"
-        },
-        {
-          "name": "Microsoft Security Response Center, CVE-2026-135312",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135312"
-        }
-      ],
-      "audience": "Windows PCs signed in with a Microsoft account that a stranger can get their hands on, such as a laptop. Nobody can use it over the internet, so a gaming PC at home is at low risk.",
-      "action": "Keep Windows updated, and do not leave a laptop where others can reach it.",
-      "expires": "2026-12-19"
     }
   ]
 }
