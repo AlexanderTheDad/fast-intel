@@ -40,8 +40,46 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "items": [
+    {
+      "id": "2026-12-17-konami-style-store-breach",
+      "date": "2026-12-17",
+      "kind": "problem",
+      "category": "security",
+      "status": "confirmed",
+      "headline": "Konami's online store was breached, with up to 2.24 million customer records at risk",
+      "summary": "Konami says someone broke into its Japanese online store on December 16 and may have taken up to about 2.24 million customer records going back to 2003: names, addresses, phone numbers, emails, birth dates, purchases and login IDs. Some digital game codes, PC ones included, may be out too. It says store passwords and card details were not taken.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "Konami Digital Entertainment notice (Japanese)",
+          "url": "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/"
+        }
+      ],
+      "audience": "Anyone who has bought from or registered with the Konami Style store in Japan. The PC itself is not affected.",
+      "action": "Be wary of calls, emails and texts claiming to be from Konami, and do not follow their links or give out details. Everyone else has nothing to do.",
+      "expires": "2026-12-27"
+    },
+    {
+      "id": "2026-12-16-steam-client-offline-controllers",
+      "date": "2026-12-16",
+      "kind": "release",
+      "headline": "Steam's December 16 update improves offline mode, controllers and Game Recording sound",
+      "summary": "Going offline now works without a connection, startup is quicker for people with very large libraries, and controller detection has been rebuilt, which ends some Xbox controllers showing up twice. Game Recording now captures sound in games that use Windows spatial audio. Steam installs it by itself.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "Steam Client Update, December 16",
+          "url": "https://store.steampowered.com/news/app/593110/view/678517573151623452"
+        }
+      ],
+      "expires": "2026-12-30"
+    },
     {
       "id": "2026-12-15-capframex-1-9-3",
       "date": "2026-12-15",
@@ -208,7 +246,7 @@
       "category": "security",
       "status": "confirmed",
       "headline": "Chrome 159 and Firefox 162 fix close to 400 security flaws between them",
-      "summary": "Google's December 8 Chrome update, 159.0.8154.58/.59 for Windows, fixes more than 270 security flaws, six rated critical, and a December 17 update, 159.0.8154.112/.113, fixes 16 more, one critical. Firefox 162, out December 8, fixes 114. Neither Google nor Mozilla says any of them has been used in attacks. Both browsers update themselves but only finish after a restart.",
+      "summary": "Google's December 8 Chrome update, 159.0.8154.58/.59, fixes more than 270 security flaws, six rated critical, and its December 17 update, 159.0.8154.112/.113, fixes 16 more, one critical. Firefox 162, out December 8, fixes 114, and 162.0.1 on December 15 one more. Neither maker says any has been used in attacks. Both browsers update themselves but only finish after a restart.",
       "applies": [],
       "sources": [
         {
@@ -222,6 +260,10 @@
         {
           "name": "Mozilla security advisory, Firefox 162",
           "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-136/"
+        },
+        {
+          "name": "Mozilla security advisory, Firefox 162.0.1",
+          "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-142/"
         },
         {
           "name": "SecurityWeek",
