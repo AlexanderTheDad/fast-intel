@@ -40,8 +40,35 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "items": [
+    {
+      "id": "2026-12-21-vimms-lair-tampered-downloads",
+      "date": "2026-12-21",
+      "kind": "problem",
+      "category": "security",
+      "status": "reported",
+      "headline": "Retro game site Vimm's Lair was hacked and handed out Windows malware in place of games",
+      "summary": "From December 21 until downloads were switched off early on December 22, people downloading from Vimm's Lair got a fake installer, later disguised as a .zip file. A volunteer moderator says it appears to steal passwords and login tokens, which is not confirmed, and that a similar site, Ziperto, was hit at the same time. Downloads there are off with no return date.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gaming/vimms-lair-downloads-taken-offline-after-hacker-turns-roms-into-malware-3438803/"
+        },
+        {
+          "name": "Time Extension",
+          "url": "https://www.timeextension.com/news/2026/12/popular-rom-sharing-website-vimms-lair-has-been-hacked"
+        },
+        {
+          "name": "Vimm's Lair message board, volunteer moderator's post",
+          "url": "https://vimm.net/bbs/?Post=39757"
+        }
+      ],
+      "audience": "Anyone who opened a file downloaded from Vimm's Lair or Ziperto on December 21 or 22. Other PCs are not affected.",
+      "action": "If you opened one, change your passwords from another device and run a full antivirus scan. The site's moderator recommends reinstalling Windows. Everyone else has nothing to do.",
+      "expires": "2027-01-20"
+    },
     {
       "id": "2026-12-17-konami-style-store-breach",
       "date": "2026-12-17",
@@ -115,25 +142,6 @@
         }
       ],
       "expires": "2027-01-10"
-    },
-    {
-      "id": "2026-12-11-eve-online-account-data-breach",
-      "date": "2026-12-11",
-      "kind": "problem",
-      "category": "security",
-      "status": "confirmed",
-      "headline": "EVE Online breach exposes account emails and can link characters to the players behind them",
-      "summary": "Developer Fenris Creations, formerly CCP Games, says someone collected EVE Online and EVE Vanguard account data from December 5 until it was stopped on December 9. Emails, usernames and character names were taken for most accounts, plus real names and birth dates for some, mostly ones made before June 2019. It says passwords and payment details were not involved.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "EVE Online security update",
-          "url": "https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026"
-        }
-      ],
-      "audience": "Anyone with an EVE Online or EVE Vanguard account. The PC itself is not affected.",
-      "action": "Turn on two-factor sign-in for the EVE account and its email, change the EVE password if you use it elsewhere, and do not follow login links in messages.",
-      "expires": "2026-12-21"
     },
     {
       "id": "2026-12-10-discord-phoenix-nitro-early-access",
@@ -245,13 +253,17 @@
       "kind": "problem",
       "category": "security",
       "status": "confirmed",
-      "headline": "Chrome 159 and Firefox 162 fix close to 400 security flaws between them",
-      "summary": "Google's December 8 Chrome update, 159.0.8154.58/.59, fixes more than 270 security flaws, six rated critical, and its December 17 update, 159.0.8154.112/.113, fixes 16 more, one critical. Firefox 162, out December 8, fixes 114, and 162.0.1 on December 15 one more. Neither maker says any has been used in attacks. Both browsers update themselves but only finish after a restart.",
+      "headline": "Chrome 159 and Firefox 162 fix more than 600 security flaws between them",
+      "summary": "Chrome 159 has had three rounds of fixes: more than 270 flaws on December 8, 236 on December 15 with 22 rated critical, and 16 on December 17, in version 159.0.8154.112/.113. Firefox 162, out December 8, fixes 114, and 162.0.1 on December 15 one more. Neither maker says any has been used in attacks. Both browsers update themselves but only finish after a restart.",
       "applies": [],
       "sources": [
         {
           "name": "Chrome Releases",
           "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
+        },
+        {
+          "name": "Chrome Releases, December 15",
+          "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
         },
         {
           "name": "Chrome Releases, December 17",
@@ -428,33 +440,6 @@
       "audience": "Anyone who installed an app called Setup Assistant from ETPS Ltd, or a Snipping Tool from a download site. Other PCs are not affected.",
       "action": "Snipping Tool already comes with Windows 11. If you installed Setup Assistant, remove it, run a full antivirus scan and change your passwords from another device.",
       "expires": "2026-12-24"
-    },
-    {
-      "id": "2026-11-21-fake-gta-vi-pc-client-stealer",
-      "date": "2026-11-21",
-      "kind": "problem",
-      "category": "security",
-      "status": "reported",
-      "headline": "A fake GTA VI PC streaming client installs malware that steals passwords, Steam and Discord logins",
-      "summary": "Bitdefender found a site offering a GTA VI cloud client for PC, which does not exist, that gets visitors to paste a command into the Run box. The command installs malware that takes saved browser passwords, cookies, Steam and Discord data, crypto wallets and screenshots. Several security outlets report it.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "Bitdefender",
-          "url": "https://www.bitdefender.com/en-us/blog/labs/fake-gta-vi-pc-client-malware-clickfix"
-        },
-        {
-          "name": "Hackread",
-          "url": "https://hackread.com/fake-gta-vi-streaming-client-malware-windows-pc/"
-        },
-        {
-          "name": "Cybernews",
-          "url": "https://cybernews.com/security/hackers-gta-vi-info-stealing-malware/"
-        }
-      ],
-      "audience": "Anyone who downloaded or ran a GTA VI PC or cloud client, or pasted a command from such a site. Other PCs are not affected.",
-      "action": "Never paste commands a website asks you to run. If you ran it, scan the PC, then change your passwords and turn on two-factor sign-in from a different device.",
-      "expires": "2026-12-21"
     }
   ]
 }
