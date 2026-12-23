@@ -40,18 +40,56 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "items": [
+    {
+      "id": "2026-12-22-hwinfo-8-70",
+      "date": "2026-12-22",
+      "kind": "release",
+      "headline": "HWiNFO 8.70 can keep its on-screen display on top and stops changing Focusrite sound settings",
+      "summary": "The hardware monitoring tool adds an option to keep its on-screen display above other windows, no longer switches sound settings by accident on Focusrite audio interfaces, and improves its support for Intel graphics.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "HWiNFO version history",
+          "url": "https://www.hwinfo.com/version-history/"
+        }
+      ],
+      "expires": "2027-01-05"
+    },
+    {
+      "id": "2026-12-22-steam-client-workshop-overlay",
+      "date": "2026-12-22",
+      "kind": "release",
+      "headline": "Steam's December 22 update fixes Workshop items downloading again and a missing overlay",
+      "summary": "Workshop items could show as 0 B and download again, or not be recognized by games, after one of Steam's own files was left empty. The in-game overlay also now appears in some older games that open with a launcher or logo screen. Steam installs the update by itself.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "Steam Client Update, December 22",
+          "url": "https://store.steampowered.com/news/app/593110/view/760708993051002418"
+        }
+      ],
+      "expires": "2027-01-05"
+    },
     {
       "id": "2026-12-21-vimms-lair-tampered-downloads",
       "date": "2026-12-21",
       "kind": "problem",
       "category": "security",
       "status": "reported",
-      "headline": "Retro game site Vimm's Lair was hacked and handed out Windows malware in place of games",
-      "summary": "From December 21 until downloads were switched off early on December 22, people downloading from Vimm's Lair got a fake installer, later disguised as a .zip file. A volunteer moderator says it appears to steal passwords and login tokens, which is not confirmed, and that a similar site, Ziperto, was hit at the same time. Downloads there are off with no return date.",
+      "headline": "Vimm's Lair and four other game and software sites were hacked to hand out Windows malware",
+      "summary": "From December 20 to 22 an attacker swapped downloads on Vimm's Lair, Ziperto, MyRealGames, ETS2World and Windows10Download for a program that lets them control the PC, sometimes named like a game's .zip file. Security firm Censys says it also tells Microsoft Defender to skip its folders. Vimm's Lair and Ziperto switched downloads off on December 22.",
       "applies": [],
       "sources": [
+        {
+          "name": "Censys",
+          "url": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+        },
         {
           "name": "Dexerto",
           "url": "https://www.dexerto.com/gaming/vimms-lair-downloads-taken-offline-after-hacker-turns-roms-into-malware-3438803/"
@@ -61,8 +99,8 @@
           "url": "https://www.timeextension.com/news/2026/12/popular-rom-sharing-website-vimms-lair-has-been-hacked"
         }
       ],
-      "audience": "Anyone who opened a file downloaded from Vimm's Lair or Ziperto on December 21 or 22. Other PCs are not affected.",
-      "action": "If you opened one, change your passwords from another device and run a full antivirus scan. The site's moderator recommends reinstalling Windows. Everyone else has nothing to do.",
+      "audience": "Anyone who opened a file downloaded from one of these five sites between December 20 and 22. Other PCs are not affected.",
+      "action": "If you opened one, change your passwords from another device and run a full antivirus scan. A Vimm's Lair moderator recommends reinstalling Windows. Everyone else has nothing to do.",
       "expires": "2027-01-20"
     },
     {
@@ -197,6 +235,33 @@
         }
       ],
       "expires": "2026-12-23"
+    },
+    {
+      "id": "2026-12-09-keychron-tampered-downloads",
+      "date": "2026-12-09",
+      "kind": "problem",
+      "category": "security",
+      "status": "reported",
+      "headline": "Some Keychron keyboard software downloaded from its official links may have carried malware",
+      "summary": "Keychron says some copies of Keychron Assist and QMK Toolbox downloaded through its Launcher web app from December 5 to 9 may not have been genuine. One user's antivirus blocked the installer as malware. Keychron posted this only as a Reddit reply, now points people to fresh copies, and has not explained how the files were swapped.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/security/downloads-from-keychron-launcher-may-not-have-been-genuine-between-5-9-december-now-ive-unlocked-a-new-fear-for-keyboard-and-mouse-web-apps/"
+        },
+        {
+          "name": "Guru3D",
+          "url": "https://www.guru3d.com/story/keychron-warns-of-malware-in-official-assist-and-qmk-toolbox-downloads/"
+        },
+        {
+          "name": "TweakTown",
+          "url": "https://www.tweaktown.com/news/115394/keychron-warns-of-possible-malware-in-keychron-assist-and-qmk-toolbox-downloads-via-its-official-launcher/index.html"
+        }
+      ],
+      "audience": "Anyone who downloaded Keychron Assist or QMK Toolbox through Keychron's Launcher from December 5 to 9. The keyboards themselves and other PCs are not affected.",
+      "action": "If you did, remove the program, delete its installer, run a full antivirus scan and change your passwords from another device. Then download a fresh copy from Keychron.",
+      "expires": "2027-01-08"
     },
     {
       "id": "2026-12-08-amd-radeon-video-bios-flaws",
