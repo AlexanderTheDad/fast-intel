@@ -102,7 +102,7 @@
     "advanced_shader_delivery holds Microsoft's published driver minimums for one Hold bullet."
   ],
 
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-23",
 
   "security_advisories": {
     "_comment": [
@@ -314,7 +314,7 @@
         "latest_tested": "26.3.1",
         "latest_known": "26.12.1",
         "latest_known_released": "2026-12-16",
-        "latest_known_reports": "AMD lists these itself: on RX 7000 cards Assassin's Creed Black Flag Resynced can crash or time out; on RX 7000 cards and newer Overwatch 2 can stutter with a lower frame rate just after launch; on RX 9000 cards Call of Duty: Modern Warfare 4 can show purple corruption in distant terrain; Sea of Thieves menus can flicker or lose UI elements. Users on several forums report videos stuttering or looping in browsers, mainly on RX 7000 cards; AMD does not list this as a known issue.",
+        "latest_known_reports": "AMD lists these itself: on RX 7000 cards Assassin's Creed Black Flag Resynced can crash or time out; on RX 7000 cards and newer Overwatch 2 can stutter with a lower frame rate just after launch; on RX 9000 cards Call of Duty: Modern Warfare 4 can show purple corruption in distant terrain; Sea of Thieves menus can flicker or lose UI elements. Users report videos stuttering or looping in browsers and media players, mainly on RX 7000 cards and also on some RX 6000 cards; an AMD representative says AMD is looking into it, but it is not in the release notes and there is no fix yet.",
         "fallback": { "version": "25.3.1", "why": "the RDNA 4 launch driver" },
         "avoid": [],
         "notes": {
@@ -329,7 +329,7 @@
         "latest_tested": "26.3.1",
         "latest_known": "26.12.1",
         "latest_known_released": "2026-12-16",
-        "latest_known_reports": "AMD lists these itself: on RX 7000 cards Assassin's Creed Black Flag Resynced can crash or time out; on RX 7000 cards and newer Overwatch 2 can stutter with a lower frame rate just after launch; on RX 9000 cards Call of Duty: Modern Warfare 4 can show purple corruption in distant terrain; Sea of Thieves menus can flicker or lose UI elements. Users on several forums report videos stuttering or looping in browsers, mainly on RX 7000 cards; AMD does not list this as a known issue.",
+        "latest_known_reports": "AMD lists these itself: on RX 7000 cards Assassin's Creed Black Flag Resynced can crash or time out; on RX 7000 cards and newer Overwatch 2 can stutter with a lower frame rate just after launch; on RX 9000 cards Call of Duty: Modern Warfare 4 can show purple corruption in distant terrain; Sea of Thieves menus can flicker or lose UI elements. Users report videos stuttering or looping in browsers and media players, mainly on RX 7000 cards and also on some RX 6000 cards; an AMD representative says AMD is looking into it, but it is not in the release notes and there is no fix yet.",
         "fallback": { "version": "25.3.1", "why": "the previous Adrenalin release" },
         "avoid": ["24.1.1", "23.12.1"],
         "notes": {
@@ -346,7 +346,7 @@
         "latest_tested": "26.3.1",
         "latest_known": "26.12.1",
         "latest_known_released": "2026-12-16",
-        "latest_known_reports": "AMD lists these itself: on RX 7000 cards Assassin's Creed Black Flag Resynced can crash or time out; on RX 7000 cards and newer Overwatch 2 can stutter with a lower frame rate just after launch; on RX 9000 cards Call of Duty: Modern Warfare 4 can show purple corruption in distant terrain; Sea of Thieves menus can flicker or lose UI elements. Users on several forums report videos stuttering or looping in browsers, mainly on RX 7000 cards; AMD does not list this as a known issue.",
+        "latest_known_reports": "AMD lists these itself: on RX 7000 cards Assassin's Creed Black Flag Resynced can crash or time out; on RX 7000 cards and newer Overwatch 2 can stutter with a lower frame rate just after launch; on RX 9000 cards Call of Duty: Modern Warfare 4 can show purple corruption in distant terrain; Sea of Thieves menus can flicker or lose UI elements. Users report videos stuttering or looping in browsers and media players, mainly on RX 7000 cards and also on some RX 6000 cards; an AMD representative says AMD is looking into it, but it is not in the release notes and there is no fix yet.",
         "fallback": { "version": "25.3.1", "why": "the previous Adrenalin release" },
         "avoid": ["24.1.1"],
         "notes": {
