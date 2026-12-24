@@ -40,8 +40,50 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "items": [
+    {
+      "id": "2026-12-23-steam-workshop-malicious-mods",
+      "date": "2026-12-23",
+      "kind": "problem",
+      "category": "security",
+      "status": "confirmed",
+      "headline": "Malware posing as mods hit the Steam Workshops of Brotato and Slay the Spire 2",
+      "summary": "Brotato's studio says so many malicious mods were being posted each day that Valve has paused new ones, and some held files that contacted a remote server. Mega Crit says malware reached the Slay the Spire 2 Workshop too, mostly mods that steal login tokens, and it now scans every new upload. Neither studio has named the mods or said how many people were hit.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "Brotato, A word about the Workshop",
+          "url": "https://store.steampowered.com/news/app/1942280/view/759583093144160597"
+        },
+        {
+          "name": "Mega Crit, Slay the Spire 2 mod rules",
+          "url": "https://megacrit.com/sts2-mod-rules/"
+        },
+        {
+          "name": "TechRaptor",
+          "url": "https://techraptor.net/gaming/news/brotato-steam-workshop-disabled-due-to-ai-mods-distributing-malware"
+        }
+      ],
+      "audience": "Anyone who recently subscribed to Workshop mods for Brotato or Slay the Spire 2. The games themselves and other PCs are not affected.",
+      "action": "Unsubscribe from mods you do not recognize and run a full antivirus scan. If it finds something, change your passwords and sign out of all sessions from another device.",
+      "expires": "2027-01-22"
+    },
+    {
+      "id": "2026-12-22-discord-voice-links",
+      "date": "2026-12-22",
+      "kind": "release",
+      "headline": "Discord no longer drops you into a call when you click a voice channel link",
+      "summary": "Clicking a link to a voice channel now shows the channel first instead of joining the call straight away. On desktop you can also click an @mention in a message you are still writing to check whose profile it is before you send it.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "Discord Update, December 22",
+          "url": "https://discord.com/blog/discord-update-december-22-2026"
+        }
+      ],
+      "expires": "2027-01-05"
+    },
     {
       "id": "2026-12-22-hwinfo-8-70",
       "date": "2026-12-22",
@@ -146,7 +188,7 @@
       "date": "2026-12-15",
       "kind": "release",
       "headline": "CapFrameX 1.9.3 shows which upscaler and frame generation a game is running",
-      "summary": "The frame-time capture tool now names the upscaler and frame generation in use with their versions and the measured frame generation factor, keeps its in-game overlay steady when a game switches FSR frame generation, and needs the .NET 11 Desktop Runtime before it will start.",
+      "summary": "The frame-time capture tool now names the upscaler and frame generation in use with their versions and the measured frame generation factor, and needs the .NET 11 Desktop Runtime before it will start. A December 23 update, 1.9.3.3, fixes a crash when its overlay starts on PCs with an old Visual C++ runtime and an overlay preview that could stay empty.",
       "applies": [],
       "sources": [
         {
@@ -218,23 +260,6 @@
       "audience": "Anyone who downloaded a GTA VI PC version or PS5 emulator, or pasted a command from such a page. Other PCs are not affected.",
       "action": "Never pause your antivirus or paste commands a website asks you to run. If you ran one, scan the PC, then change your passwords and turn on two-factor sign-in from a different device.",
       "expires": "2027-01-09"
-    },
-    {
-      "id": "2026-12-09-nvidia-reflex-2-frame-warp",
-      "date": "2026-12-09",
-      "kind": "release",
-      "headline": "NVIDIA Reflex 2 with Frame Warp arrives, with THE FINALS as its first game",
-      "summary": "Frame Warp shifts each finished frame to match the newest mouse movement just before it is shown, so turning the camera feels more immediate on GeForce RTX cards. NVIDIA claims up to 74% lower PC latency in THE FINALS. It shortens the delay on camera movement only, not on mouse clicks.",
-      "applies": [
-        "gpu-name:RTX"
-      ],
-      "sources": [
-        {
-          "name": "NVIDIA GeForce news",
-          "url": "https://www.nvidia.com/en-us/geforce/news/reflex-2-frame-warp-available-now-in-the-finals/"
-        }
-      ],
-      "expires": "2026-12-23"
     },
     {
       "id": "2026-12-09-keychron-tampered-downloads",
