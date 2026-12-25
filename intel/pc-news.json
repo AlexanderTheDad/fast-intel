@@ -40,7 +40,7 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "items": [
     {
       "id": "2026-12-23-steam-workshop-malicious-mods",
@@ -146,6 +146,29 @@
       "expires": "2027-01-20"
     },
     {
+      "id": "2026-12-19-itch-io-2015-database-breach",
+      "date": "2026-12-19",
+      "kind": "problem",
+      "category": "security",
+      "status": "confirmed",
+      "headline": "Game store itch.io says a 2015 copy of its account database was stolen",
+      "summary": "itch.io says an attacker broke into an old server on December 15 and took usernames, emails, scrambled passwords and purchase records from April 2015 and earlier. It has switched off about 43,000 old passwords that may still have been in use. It says full card numbers were not in the copy and it has no sign that its current database was reached.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "itch.io, Notice of Security Incident",
+          "url": "https://itch.io/docs/general/security-incident-2026"
+        },
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/game-store-itch-io-revealed-a-security-incident/"
+        }
+      ],
+      "audience": "Anyone who had an itch.io account or bought something there on or before April 14, 2015. Newer accounts were not in the copy, and the PC itself is not affected.",
+      "action": "If you used your 2015 itch.io password anywhere else, change it there. Turn on two-factor sign-in and be wary of emails about your itch.io account or purchases.",
+      "expires": "2026-12-29"
+    },
+    {
       "id": "2026-12-17-konami-style-store-breach",
       "date": "2026-12-17",
       "kind": "problem",
@@ -218,25 +241,6 @@
         }
       ],
       "expires": "2027-01-10"
-    },
-    {
-      "id": "2026-12-10-discord-phoenix-nitro-early-access",
-      "date": "2026-12-10",
-      "kind": "release",
-      "headline": "Discord's rebuilt desktop app, Phoenix, opens to Nitro members in early access",
-      "summary": "Discord has rebuilt its app in Rust and says the new version opens faster and uses a fraction of the memory and CPU of the current one, leaving more for games. Nitro members get it first on Windows, with rough edges expected and a way to switch back. It comes to everyone for free later; Discord gives no date.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "Discord support",
-          "url": "https://support.discord.com/hc/en-us/articles/45653406599575-How-to-Try-Discord-Phoenix-with-Nitro-Early-Access"
-        },
-        {
-          "name": "TechPowerUp",
-          "url": "https://www.techpowerup.com/355742/discords-rebuilt-rust-client-enters-nitro-early-access-on-desktop-and-mobile"
-        }
-      ],
-      "expires": "2026-12-24"
     },
     {
       "id": "2026-12-10-fake-gta-vi-pc-downloads-three-stealers",
@@ -499,33 +503,6 @@
       "audience": "Anyone who recently installed or updated Q-Dir or DesktopOK. Other PCs are not affected.",
       "action": "If you recently installed or updated either tool, run a full antivirus scan, since removing the program alone may leave the malware behind, then change your passwords from another device.",
       "expires": "2026-12-26"
-    },
-    {
-      "id": "2026-11-24-microsoft-store-vinci-rat",
-      "date": "2026-11-24",
-      "kind": "problem",
-      "category": "security",
-      "status": "reported",
-      "headline": "Fake Snipping Tool downloads led to a Microsoft Store app that gave attackers control of the PC",
-      "summary": "Security firm eSentire says a fake Snipping Tool site sent people to an app called Setup Assistant in the Microsoft Store, which then installed remote-control malware. Addresses posing as Roblox and Microsoft Teams downloads were found on the same domain. The Hacker News reports the app is no longer in the Store.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "eSentire",
-          "url": "https://www.esentire.com/blog/vinci-rat-lives-in-the-microsoft-store"
-        },
-        {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html"
-        },
-        {
-          "name": "Cybernews",
-          "url": "https://cybernews.com/security/malware-found-on-microsoft-store-vinci-rat-trojan/"
-        }
-      ],
-      "audience": "Anyone who installed an app called Setup Assistant from ETPS Ltd, or a Snipping Tool from a download site. Other PCs are not affected.",
-      "action": "Snipping Tool already comes with Windows 11. If you installed Setup Assistant, remove it, run a full antivirus scan and change your passwords from another device.",
-      "expires": "2026-12-24"
     }
   ]
 }
