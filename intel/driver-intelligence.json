@@ -102,7 +102,7 @@
     "advanced_shader_delivery holds Microsoft's published driver minimums for one Hold bullet."
   ],
 
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-25",
 
   "security_advisories": {
     "_comment": [
@@ -223,15 +223,15 @@
   "nvidia": {
     "RTX 50": {
       "fortnite": {
-        "recommended": "610.47",
-        "latest_tested": "610.47",
+        "recommended": "621.47",
+        "latest_tested": "621.47",
         "latest_known": "621.47",
         "latest_known_released": "2026-12-01",
         "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. Users on NVIDIA's own forum, covered by several outlets, report black screens that need a hard reboot, crashes with ray tracing or DLSS on in some games, Unreal Engine 5 games crashing at startup, and stutter in CPU-heavy scenes while average FPS looks normal; NVIDIA has not confirmed them.",
         "fallback": { "version": "595.97", "why": "the last driver before the 610 branch jump" },
         "avoid": ["610.74"],
         "notes": {
-          "610.47": "on a 4080 SUPER it improved frame-time consistency by 38%, and on a 2080 Ti it removed the hard stalls entirely (min FPS 2.1 to 22.7, 1% lows +21%, stutter time -28%). It does shift burst-moment work onto the CPU, so a CPU older than a 9900K or Ryzen 5000 can bottleneck in heavy scenes.",
+          "621.47": "on a 4080 SUPER, four three-minute runs of a Fortnite replay averaged 594.6 FPS at a 600 cap, with 1% lows of 398 to 399, and weeks of daily use were trouble-free. It has not been compared side by side with an older driver, so FAST claims no FPS gain.",
           "610.74": "your screen flickers to black and comes back, at the desktop as well as in game. It is this release specifically, not the whole 610 branch."
         },
         "download_url": "https://www.nvidia.com/Download/index.aspx"
@@ -239,15 +239,15 @@
     },
     "RTX 40": {
       "fortnite": {
-        "recommended": "610.47",
-        "latest_tested": "610.47",
+        "recommended": "621.47",
+        "latest_tested": "621.47",
         "latest_known": "621.47",
         "latest_known_released": "2026-12-01",
         "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. Users on NVIDIA's own forum, covered by several outlets, report black screens that need a hard reboot, crashes with ray tracing or DLSS on in some games, Unreal Engine 5 games crashing at startup, and stutter in CPU-heavy scenes while average FPS looks normal; NVIDIA has not confirmed them.",
         "fallback": { "version": "595.97", "why": "the last driver before the 610 branch jump" },
         "avoid": ["610.74", "546.01"],
         "notes": {
-          "610.47": "on a 4080 SUPER it improved frame-time consistency by 38%, and on a 2080 Ti it removed the hard stalls entirely (min FPS 2.1 to 22.7, 1% lows +21%, stutter time -28%). It does shift burst-moment work onto the CPU, so a CPU older than a 9900K or Ryzen 5000 can bottleneck in heavy scenes.",
+          "621.47": "on a 4080 SUPER, four three-minute runs of a Fortnite replay averaged 594.6 FPS at a 600 cap, with 1% lows of 398 to 399, and weeks of daily use were trouble-free. It has not been compared side by side with an older driver, so FAST claims no FPS gain.",
           "610.74": "your screen flickers to black and comes back, at the desktop as well as in game. It is this release specifically, not the whole 610 branch.",
           "546.01": "your FPS drops the longer you play, and only restarting the game brings it back."
         },
@@ -256,15 +256,15 @@
     },
     "RTX 30": {
       "fortnite": {
-        "recommended": "610.47",
-        "latest_tested": "610.47",
+        "recommended": "621.47",
+        "latest_tested": "621.47",
         "latest_known": "621.47",
         "latest_known_released": "2026-12-01",
         "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. Users on NVIDIA's own forum, covered by several outlets, report black screens that need a hard reboot, crashes with ray tracing or DLSS on in some games, Unreal Engine 5 games crashing at startup, and stutter in CPU-heavy scenes while average FPS looks normal; NVIDIA has not confirmed them.",
         "fallback": { "version": "595.97", "why": "the last driver before the 610 branch jump" },
         "avoid": ["610.74", "546.01", "537.58"],
         "notes": {
-          "610.47": "on a 4080 SUPER it improved frame-time consistency by 38%, and on a 2080 Ti it removed the hard stalls entirely (min FPS 2.1 to 22.7, 1% lows +21%, stutter time -28%). It does shift burst-moment work onto the CPU, so a CPU older than a 9900K or Ryzen 5000 can bottleneck in heavy scenes.",
+          "621.47": "on a 4080 SUPER, four three-minute runs of a Fortnite replay averaged 594.6 FPS at a 600 cap, with 1% lows of 398 to 399, and weeks of daily use were trouble-free. It has not been compared side by side with an older driver, so FAST claims no FPS gain.",
           "610.74": "your screen flickers to black and comes back, at the desktop as well as in game. It is this release specifically, not the whole 610 branch.",
           "546.01": "your FPS drops the longer you play, and only restarting the game brings it back.",
           "537.58": "Fortnite stutter-spikes on RTX 30-series while shaders compile."
@@ -274,15 +274,15 @@
     },
     "RTX 20": {
       "fortnite": {
-        "recommended": "610.47",
-        "latest_tested": "610.47",
+        "recommended": "621.47",
+        "latest_tested": "621.47",
         "latest_known": "621.47",
         "latest_known_released": "2026-12-01",
         "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. Users on NVIDIA's own forum, covered by several outlets, report black screens that need a hard reboot, crashes with ray tracing or DLSS on in some games, Unreal Engine 5 games crashing at startup, and stutter in CPU-heavy scenes while average FPS looks normal; NVIDIA has not confirmed them.",
         "fallback": { "version": "595.97", "why": "the last driver before the 610 branch jump" },
         "avoid": ["610.74", "546.01"],
         "notes": {
-          "610.47": "on a 4080 SUPER it improved frame-time consistency by 38%, and on a 2080 Ti it removed the hard stalls entirely (min FPS 2.1 to 22.7, 1% lows +21%, stutter time -28%). It does shift burst-moment work onto the CPU, so a CPU older than a 9900K or Ryzen 5000 can bottleneck in heavy scenes.",
+          "621.47": "on a 4080 SUPER, four three-minute runs of a Fortnite replay averaged 594.6 FPS at a 600 cap, with 1% lows of 398 to 399, and weeks of daily use were trouble-free. It has not been compared side by side with an older driver, so FAST claims no FPS gain.",
           "610.74": "your screen flickers to black and comes back, at the desktop as well as in game. It is this release specifically, not the whole 610 branch.",
           "546.01": "your FPS drops the longer you play, and only restarting the game brings it back."
         },
@@ -291,15 +291,15 @@
     },
     "GTX 16": {
       "fortnite": {
-        "recommended": "610.47",
-        "latest_tested": "610.47",
+        "recommended": "621.47",
+        "latest_tested": "621.47",
         "latest_known": "621.47",
         "latest_known_released": "2026-12-01",
         "latest_known_reports": "NVIDIA lists one itself: S.T.A.L.K.E.R. 2 may fail to launch when a virtual display adapter is installed. Users on NVIDIA's own forum, covered by several outlets, report black screens that need a hard reboot, Unreal Engine 5 games crashing at startup, and stutter in CPU-heavy scenes while average FPS looks normal; NVIDIA has not confirmed them.",
         "fallback": { "version": "595.97", "why": "the last driver before the 610 branch jump" },
         "avoid": ["610.74"],
         "notes": {
-          "610.47": "on a 4080 SUPER it improved frame-time consistency by 38%, and on a 2080 Ti it removed the hard stalls entirely (min FPS 2.1 to 22.7, 1% lows +21%, stutter time -28%). It does shift burst-moment work onto the CPU, so a CPU older than a 9900K or Ryzen 5000 can bottleneck in heavy scenes.",
+          "621.47": "on a 4080 SUPER, four three-minute runs of a Fortnite replay averaged 594.6 FPS at a 600 cap, with 1% lows of 398 to 399, and weeks of daily use were trouble-free. It has not been compared side by side with an older driver, so FAST claims no FPS gain.",
           "610.74": "your screen flickers to black and comes back, at the desktop as well as in game. It is this release specifically, not the whole 610 branch."
         },
         "download_url": "https://www.nvidia.com/Download/index.aspx"
