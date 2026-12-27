@@ -40,7 +40,7 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-27",
   "items": [
     {
       "id": "2026-12-23-steam-workshop-malicious-mods",
@@ -121,9 +121,13 @@
       "category": "security",
       "status": "reported",
       "headline": "Vimm's Lair and four other game and software sites were hacked to hand out Windows malware",
-      "summary": "From December 20 to 22 an attacker swapped downloads on Vimm's Lair, Ziperto, MyRealGames, ETS2World and Windows10Download for a program that lets them control the PC, sometimes named like a game's .zip file. Security firm Censys says it also tells Microsoft Defender to skip its folders. Vimm's Lair and Ziperto switched downloads off on December 22.",
+      "summary": "From December 20 to 22 an attacker swapped downloads on Vimm's Lair, Ziperto, MyRealGames, ETS2World and Windows10Download for malware that lets them control the PC. Security firm Censys says it also tells Microsoft Defender to skip its folders. Vimm's Lair says its files are cleaned and back online, but the attacker reached its database and may have seen scrambled message board passwords.",
       "applies": [],
       "sources": [
+        {
+          "name": "Vimm's Lair, December 24 notice",
+          "url": "https://vimm.net/"
+        },
         {
           "name": "Censys",
           "url": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
@@ -141,8 +145,8 @@
           "url": "https://www.timeextension.com/news/2026/12/popular-rom-sharing-website-vimms-lair-has-been-hacked"
         }
       ],
-      "audience": "Anyone who opened a file downloaded from one of these five sites between December 20 and 22. Other PCs are not affected.",
-      "action": "If you opened one, change your passwords from another device and run a full antivirus scan. A Vimm's Lair moderator recommends reinstalling Windows. Everyone else has nothing to do.",
+      "audience": "Anyone who opened a file downloaded from these five sites between December 20 and 22, or has a Vimm's Lair message board account. Other PCs are not affected.",
+      "action": "If you opened one, run a full antivirus scan and change your passwords from another device; a site moderator advises reinstalling Windows. Board members: change that password everywhere you used it.",
       "expires": "2027-01-20"
     },
     {
@@ -476,33 +480,6 @@
       "audience": "Anyone who ran a game cheat, script or bot from such a page, or pasted a command it gave. Other PCs are not affected.",
       "action": "Never paste commands a website asks you to run. If you ran one, scan the PC, then change your passwords, sign out of all sessions and turn on two-factor sign-in from a different device.",
       "expires": "2026-12-31"
-    },
-    {
-      "id": "2026-11-26-q-dir-desktopok-tampered-downloads",
-      "date": "2026-11-26",
-      "kind": "problem",
-      "category": "security",
-      "status": "reported",
-      "headline": "Q-Dir and DesktopOK downloads from their official site were tampered with to install malware",
-      "summary": "Security firm AhnLab found installers for the free Windows tools Q-Dir and DesktopOK on the official SoftwareOK site that also install remote-control malware while the real program runs. It names Q-Dir 12.83, 12.84 and 12.85 and DesktopOK 12.82 and 12.85, and saw signs that updating an existing copy could bring it too. How the files were swapped is not known.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "AhnLab ASEC",
-          "url": "https://asec.ahnlab.com/en/96827/"
-        },
-        {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html"
-        },
-        {
-          "name": "Seoul Economic Daily",
-          "url": "https://en.sedaily.com/business/2026/11/28/malware-found-in-downloads-from-official-q-dir-desktopok"
-        }
-      ],
-      "audience": "Anyone who recently installed or updated Q-Dir or DesktopOK. Other PCs are not affected.",
-      "action": "If you recently installed or updated either tool, run a full antivirus scan, since removing the program alone may leave the malware behind, then change your passwords from another device.",
-      "expires": "2026-12-26"
     }
   ]
 }
