@@ -40,8 +40,54 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "items": [
+    {
+      "id": "2026-12-28-claude-desktop-device-check",
+      "date": "2026-12-28",
+      "kind": "problem",
+      "category": "security",
+      "status": "reported",
+      "headline": "Anthropic drops a hidden check from its Claude desktop app that collected details about the PC",
+      "summary": "Developers found that the Claude app for Windows and Mac could send Anthropic a report on the computer: hardware IDs, network settings, security software and counts of key presses, though they saw no sign of it recording what was typed. An Anthropic engineer says it was a test on some accounts to catch people reselling access, did not read chats and is off. The newest version no longer has it.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
+        }
+      ],
+      "audience": "Anyone with the Claude desktop app installed. Other PCs are not affected.",
+      "action": "Update the Claude desktop app, or remove it if you no longer use it.",
+      "expires": "2027-01-07"
+    },
+    {
+      "id": "2026-12-25-eztv-tampered-downloads",
+      "date": "2026-12-25",
+      "kind": "problem",
+      "category": "security",
+      "status": "reported",
+      "headline": "Torrent site EZTV was hacked, and nearly all its TV downloads now lead to Windows malware",
+      "summary": "Users noticed on Christmas Day that EZTV's links led to a ZIP file holding a Windows program instead of a TV show. TorrentFreak found it behind 498 of the 500 listings it checked, now named after the episode people want. Few antivirus tools flagged it, and what it finally does is not known. The site has not commented, and no link to the Vimm's Lair hack is proven.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "TorrentFreak",
+          "url": "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it"
+        }
+      ],
+      "audience": "Anyone who opened a program that came from an EZTV download since about December 25. Other PCs are not affected.",
+      "action": "If you ran one, disconnect the PC, run a full antivirus scan or reinstall Windows, and change your passwords from another device.",
+      "expires": "2027-01-24"
+    },
     {
       "id": "2026-12-23-steam-workshop-malicious-mods",
       "date": "2026-12-23",
@@ -171,29 +217,6 @@
       "audience": "Anyone who had an itch.io account or bought something there on or before April 14, 2015. Newer accounts were not in the copy, and the PC itself is not affected.",
       "action": "If you used your 2015 itch.io password anywhere else, change it there. Turn on two-factor sign-in and be wary of emails about your itch.io account or purchases.",
       "expires": "2026-12-29"
-    },
-    {
-      "id": "2026-12-17-konami-style-store-breach",
-      "date": "2026-12-17",
-      "kind": "problem",
-      "category": "security",
-      "status": "confirmed",
-      "headline": "Konami's online store was breached, with up to 2.24 million customer records at risk",
-      "summary": "Konami says someone broke into its Japanese online store on December 16 and may have taken up to about 2.24 million customer records going back to 2003: names, addresses, phone numbers, emails, birth dates, purchases and login IDs. Some digital game codes, PC ones included, may be out too. It says store passwords and card details were not taken.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "Konami Digital Entertainment notice (Japanese)",
-          "url": "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
-        },
-        {
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/"
-        }
-      ],
-      "audience": "Anyone who has bought from or registered with the Konami Style store in Japan. The PC itself is not affected.",
-      "action": "Be wary of calls, emails and texts claiming to be from Konami, and do not follow their links or give out details. Everyone else has nothing to do.",
-      "expires": "2026-12-27"
     },
     {
       "id": "2026-12-16-steam-client-offline-controllers",
@@ -340,45 +363,6 @@
       "audience": "Owners of Radeon RX Vega, RX 5000, RX 6000 and RX 7000 cards. The serious flaws need an attacker who already has high-level access to the PC, so the everyday risk is low.",
       "action": "Keep Windows and your browser updated and avoid untrusted downloads. RX 7000 owners can check their card maker's support page for a firmware update.",
       "expires": "2027-01-07"
-    },
-    {
-      "id": "2026-12-08-chrome-159-firefox-162-security-fixes",
-      "date": "2026-12-08",
-      "kind": "problem",
-      "category": "security",
-      "status": "confirmed",
-      "headline": "Chrome 159 and Firefox 162 fix more than 600 security flaws between them",
-      "summary": "Chrome 159 has had three rounds of fixes: more than 270 flaws on December 8, 236 on December 15 with 22 rated critical, and 16 on December 17, in version 159.0.8154.112/.113. Firefox 162, out December 8, fixes 114, and 162.0.1 on December 15 one more. Neither maker says any has been used in attacks. Both browsers update themselves but only finish after a restart.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "Chrome Releases",
-          "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
-        },
-        {
-          "name": "Chrome Releases, December 15",
-          "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-        },
-        {
-          "name": "Chrome Releases, December 17",
-          "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html"
-        },
-        {
-          "name": "Mozilla security advisory, Firefox 162",
-          "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-136/"
-        },
-        {
-          "name": "Mozilla security advisory, Firefox 162.0.1",
-          "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-142/"
-        },
-        {
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/"
-        }
-      ],
-      "audience": "Anyone who uses Chrome or Firefox on a PC and has not restarted the browser since the update arrived.",
-      "action": "Keep your browser updated: restart Chrome or Firefox if it asks.",
-      "expires": "2026-12-27"
     },
     {
       "id": "2026-12-07-teamviewer-critical-flaw",
