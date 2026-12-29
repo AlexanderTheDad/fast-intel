@@ -40,28 +40,32 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "items": [
     {
       "id": "2026-12-28-claude-desktop-device-check",
       "date": "2026-12-28",
       "kind": "problem",
       "category": "security",
-      "status": "reported",
-      "headline": "Anthropic drops a hidden check from its Claude desktop app that collected details about the PC",
-      "summary": "Developers found that the Claude app for Windows and Mac could send Anthropic a report on the computer: hardware IDs, network settings, security software and counts of key presses, though they saw no sign of it recording what was typed. An Anthropic engineer says it was a test on some accounts to catch people reselling access, did not read chats and is off. The newest version no longer has it.",
+      "status": "confirmed",
+      "headline": "Anthropic removes a hidden check from its Claude desktop app that collected details about the PC",
+      "summary": "Anthropic says a fraud test in Claude for Windows and Mac took hardware IDs, security settings and network details from under 10% of personal accounts from December 15 to 27. Developers who found it say the code could also count key presses. Anthropic says no chats or typing were read, admits the code was broader than needed, has turned it off and is deleting the data.",
       "applies": [],
       "sources": [
         {
+          "name": "Anthropic, Removing a fraud prevention test from Claude",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        },
+        {
           "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
         },
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
         }
       ],
-      "audience": "Anyone with the Claude desktop app installed. Other PCs are not affected.",
+      "audience": "Anyone who used the Claude desktop app with a Free, Pro, Max or Ultra account from December 15 to 27. Other PCs are not affected.",
       "action": "Update the Claude desktop app, or remove it if you no longer use it.",
       "expires": "2027-01-07"
     },
