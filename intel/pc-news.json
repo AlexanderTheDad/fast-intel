@@ -40,8 +40,52 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "items": [
+    {
+      "id": "2026-12-29-obs-studio-33-1",
+      "date": "2026-12-29",
+      "kind": "release",
+      "headline": "OBS Studio 33.1 adds ASIO audio devices and VST3 audio filters",
+      "summary": "Streamers on Windows can now use ASIO audio interfaces as a source or an output, and add VST3 effects to any audio source. OBS also stops loading certain third-party plugins when they are too old, to cut down on crashes, so an outdated plugin may no longer appear after the update.",
+      "applies": [
+        "app:obs"
+      ],
+      "sources": [
+        {
+          "name": "OBS Studio 33.1.0 release notes",
+          "url": "https://github.com/obsproject/obs-studio/releases/tag/33.1.0"
+        }
+      ],
+      "expires": "2027-01-12"
+    },
+    {
+      "id": "2026-12-28-asus-laptop-touchpad-driver",
+      "date": "2026-12-28",
+      "kind": "problem",
+      "category": "security",
+      "status": "confirmed",
+      "headline": "Old ASUS laptops, ROG models included, carry a touchpad driver flaw that will not be fixed",
+      "summary": "Someone who already has access to a normal account on the laptop could use the flaw to take full control of Windows. The official record lists older models such as the ROG G752, GL552 and GX700, Zenbook UX305 and X555. ASUS no longer updates this driver, says to stop using it, and offers a small tool that removes the risky files. It is rated 7.3 out of 10.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "ASUS Support, CVE-2026-137719",
+          "url": "https://www.asus.com/support/faq/1057861/"
+        },
+        {
+          "name": "CVE record with the list of models",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-137719"
+        },
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Asus-advises-owners-of-239-older-laptop-models-to-stop-using-them-over-touchpad-driver-flaw.1491388.0.html"
+        }
+      ],
+      "audience": "Owners of the older ASUS laptops named in the CVE record. Desktop PCs and other laptops are not affected.",
+      "action": "Look for your model in the CVE record. If it is listed, run the removal tool from ASUS's support page.",
+      "expires": "2027-01-27"
+    },
     {
       "id": "2026-12-28-claude-desktop-device-check",
       "date": "2026-12-28",
@@ -75,8 +119,8 @@
       "kind": "problem",
       "category": "security",
       "status": "reported",
-      "headline": "Torrent site EZTV was hacked, and nearly all its TV downloads now lead to Windows malware",
-      "summary": "Users noticed on Christmas Day that EZTV's links led to a ZIP file holding a Windows program instead of a TV show. TorrentFreak found it behind 498 of the 500 listings it checked, now named after the episode people want. Few antivirus tools flagged it, and what it finally does is not known. The site has not commented, and no link to the Vimm's Lair hack is proven.",
+      "headline": "Torrent site EZTV's TV downloads led to Windows malware, and copies spread to The Pirate Bay",
+      "summary": "From Christmas Day EZTV's links led to a ZIP file holding a Windows program instead of a TV show. TorrentFreak found it behind 498 of 500 listings it checked, and the same files reached The Pirate Bay and other torrent sites. By December 29 EZTV's listings looked normal again, but its short notice did not mention malware. What the program finally does is not known.",
       "applies": [],
       "sources": [
         {
@@ -84,11 +128,15 @@
           "url": "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
         },
         {
+          "name": "TorrentFreak, spread to The Pirate Bay",
+          "url": "https://torrentfreak.com/malware-torrents-from-eztv-hack-spread-to-the-pirate-bay/"
+        },
+        {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it"
         }
       ],
-      "audience": "Anyone who opened a program that came from an EZTV download since about December 25. Other PCs are not affected.",
+      "audience": "Anyone who opened a program that came from a TV show torrent on EZTV, The Pirate Bay or a similar site since about December 25. Other PCs are not affected.",
       "action": "If you ran one, disconnect the PC, run a full antivirus scan or reinstall Windows, and change your passwords from another device.",
       "expires": "2027-01-24"
     },
@@ -200,29 +248,6 @@
       "expires": "2027-01-20"
     },
     {
-      "id": "2026-12-19-itch-io-2015-database-breach",
-      "date": "2026-12-19",
-      "kind": "problem",
-      "category": "security",
-      "status": "confirmed",
-      "headline": "Game store itch.io says a 2015 copy of its account database was stolen",
-      "summary": "itch.io says an attacker broke into an old server on December 15 and took usernames, emails, scrambled passwords and purchase records from April 2015 and earlier. It has switched off about 43,000 old passwords that may still have been in use. It says full card numbers were not in the copy and it has no sign that its current database was reached.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "itch.io, Notice of Security Incident",
-          "url": "https://itch.io/docs/general/security-incident-2026"
-        },
-        {
-          "name": "GamingOnLinux",
-          "url": "https://www.gamingonlinux.com/2026/12/game-store-itch-io-revealed-a-security-incident/"
-        }
-      ],
-      "audience": "Anyone who had an itch.io account or bought something there on or before April 14, 2015. Newer accounts were not in the copy, and the PC itself is not affected.",
-      "action": "If you used your 2015 itch.io password anywhere else, change it there. Turn on two-factor sign-in and be wary of emails about your itch.io account or purchases.",
-      "expires": "2026-12-29"
-    },
-    {
       "id": "2026-12-16-steam-client-offline-controllers",
       "date": "2026-12-16",
       "kind": "release",
@@ -236,21 +261,6 @@
         }
       ],
       "expires": "2026-12-30"
-    },
-    {
-      "id": "2026-12-15-capframex-1-9-3",
-      "date": "2026-12-15",
-      "kind": "release",
-      "headline": "CapFrameX 1.9.3 shows which upscaler and frame generation a game is running",
-      "summary": "The frame-time capture tool now names the upscaler and frame generation in use with their versions and the measured frame generation factor, and needs the .NET 11 Desktop Runtime before it will start. A December 23 update, 1.9.3.3, fixes a crash when its overlay starts on PCs with an old Visual C++ runtime and an overlay preview that could stay empty.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "CapFrameX releases",
-          "url": "https://github.com/CXWorld/CapFrameX/releases/tag/v1.9.3"
-        }
-      ],
-      "expires": "2026-12-29"
     },
     {
       "id": "2026-12-11-windows-task-manager-cpu-speed",
