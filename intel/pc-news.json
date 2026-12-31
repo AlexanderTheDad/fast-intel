@@ -40,7 +40,7 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "items": [
     {
       "id": "2026-12-29-obs-studio-33-1",
@@ -58,6 +58,29 @@
         }
       ],
       "expires": "2027-01-12"
+    },
+    {
+      "id": "2026-12-29-roblox-playtest-invites",
+      "date": "2026-12-29",
+      "kind": "problem",
+      "category": "security",
+      "status": "reported",
+      "headline": "Roblox players on Windows report hacked accounts after invitations to test unknown games",
+      "summary": "Players describe a stranger's invitation, a game that crashed as they joined, then missing items and sign-ins they did not make. Posts claim a flaw lets a Roblox game steal the login or run programs on the PC. That is not proven, the reports may trace back to a few cases, and the outlets had found no statement from Roblox by December 30.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "TechPowerUp",
+          "url": "https://www.techpowerup.com/356230/roblox-games-exposed-players-to-alleged-rce-vulnerability"
+        },
+        {
+          "name": "Player.One",
+          "url": "https://www.player.one/roblox-players-warned-about-possible-windows-exploit-after-reports-stolen-accounts-164992"
+        }
+      ],
+      "audience": "People who play Roblox on Windows, mainly anyone who joined an unfamiliar game after an invitation from a stranger. Other PCs are not affected.",
+      "action": "Ignore playtest invitations from strangers and turn on two-step verification. If your account shows activity that is not yours, scan the PC and change the password from another device.",
+      "expires": "2027-01-28"
     },
     {
       "id": "2026-12-28-asus-laptop-touchpad-driver",
@@ -139,6 +162,29 @@
       "audience": "Anyone who opened a program that came from a TV show torrent on EZTV, The Pirate Bay or a similar site since about December 25. Other PCs are not affected.",
       "action": "If you ran one, disconnect the PC, run a full antivirus scan or reinstall Windows, and change your passwords from another device.",
       "expires": "2027-01-24"
+    },
+    {
+      "id": "2026-12-24-zerotier-breach",
+      "date": "2026-12-24",
+      "kind": "problem",
+      "category": "security",
+      "status": "confirmed",
+      "headline": "ZeroTier, used to play LAN games over the internet, was hacked and tells users to rebuild networks",
+      "summary": "Attackers were inside ZeroTier's systems from December 18 to 22 and reached databases and limited billing data. They could also have reached keys that would let them add their own devices to a user's network; ZeroTier has no evidence that happened. It says the ZeroTier One app, traffic inside networks and self-hosted controllers are not affected.",
+      "applies": [],
+      "sources": [
+        {
+          "name": "ZeroTier incident notice",
+          "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+        }
+      ],
+      "audience": "Anyone with a ZeroTier account or a PC joined to a ZeroTier network made before the December 24 notice. Other PCs are not affected.",
+      "action": "Create a new ZeroTier network, move your devices to it and set up two-factor sign-in again. If a friend runs the network, ask them to do it.",
+      "expires": "2027-01-23"
     },
     {
       "id": "2026-12-23-steam-workshop-malicious-mods",
@@ -246,21 +292,6 @@
       "audience": "Anyone who opened a file downloaded from these five sites between December 20 and 22, or has a Vimm's Lair message board account. Other PCs are not affected.",
       "action": "If you opened one, run a full antivirus scan and change your passwords from another device; a site moderator advises reinstalling Windows. Board members: change that password everywhere you used it.",
       "expires": "2027-01-20"
-    },
-    {
-      "id": "2026-12-16-steam-client-offline-controllers",
-      "date": "2026-12-16",
-      "kind": "release",
-      "headline": "Steam's December 16 update improves offline mode, controllers and Game Recording sound",
-      "summary": "Going offline now works without a connection, startup is quicker for people with very large libraries, and controller detection has been rebuilt, which ends some Xbox controllers showing up twice. Game Recording now captures sound in games that use Windows spatial audio. Steam installs it by itself.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "Steam Client Update, December 16",
-          "url": "https://store.steampowered.com/news/app/593110/view/678517573151623452"
-        }
-      ],
-      "expires": "2026-12-30"
     },
     {
       "id": "2026-12-11-windows-task-manager-cpu-speed",
