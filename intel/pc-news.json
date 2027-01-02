@@ -65,17 +65,17 @@
       "kind": "problem",
       "category": "security",
       "status": "reported",
-      "headline": "Malicious Roblox games could run programs on Windows PCs, says an email sent to affected players",
-      "summary": "The trading site Rolimon's has published an email it says Roblox is sending. It says games made from December 26 to 29 could run code on the Windows PCs of players who joined, enough to steal a Roblox login or add malware. Roblox says it has updated the app, removed the games found so far and seen no attempts since December 29. Roblox has no public notice we could find.",
+      "headline": "Roblox tells affected players that malicious games could run programs on their Windows PCs",
+      "summary": "In a notice shared by the trading site Rolimon's, Roblox says games made from December 26 to 29 could run code on the Windows PCs of players who joined, enough to steal a Roblox login or add malware. It says it has signed those players out, updated the app, removed the games it found and is working to return stolen items. It has not answered BleepingComputer's questions.",
       "applies": [],
       "sources": [
         {
-          "name": "Rolimon's, on Roblox's email to players",
+          "name": "Rolimon's, on Roblox's notice to players",
           "url": "https://x.com/Rolimons/status/2138849838179520881"
         },
         {
-          "name": "CyberSIXT",
-          "url": "https://cybersixt.com/originals/roblox-rce-malicious-games"
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
         },
         {
           "name": "Player.One, the first reports",
