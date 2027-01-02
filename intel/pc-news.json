@@ -40,7 +40,7 @@
     "someone's problem unless its maker said so; never claim anything works with an anti-cheat;",
     "a single article or a rumour is not news; at most 20 live items."
   ],
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-02",
   "items": [
     {
       "id": "2026-12-29-obs-studio-33-1",
@@ -65,21 +65,25 @@
       "kind": "problem",
       "category": "security",
       "status": "reported",
-      "headline": "Roblox players on Windows report hacked accounts after invitations to test unknown games",
-      "summary": "Players describe a stranger's invitation, a game that crashed as they joined, then missing items and sign-ins they did not make. Posts claim a flaw lets a Roblox game steal the login or run programs on the PC. That is not proven, the reports may trace back to a few cases, and the outlets had found no statement from Roblox by December 30.",
+      "headline": "Malicious Roblox games could run programs on Windows PCs, says an email sent to affected players",
+      "summary": "The trading site Rolimon's has published an email it says Roblox is sending. It says games made from December 26 to 29 could run code on the Windows PCs of players who joined, enough to steal a Roblox login or add malware. Roblox says it has updated the app, removed the games found so far and seen no attempts since December 29. Roblox has no public notice we could find.",
       "applies": [],
       "sources": [
         {
-          "name": "TechPowerUp",
-          "url": "https://www.techpowerup.com/356230/roblox-games-exposed-players-to-alleged-rce-vulnerability"
+          "name": "Rolimon's, on Roblox's email to players",
+          "url": "https://x.com/Rolimons/status/2138849838179520881"
         },
         {
-          "name": "Player.One",
+          "name": "CyberSIXT",
+          "url": "https://cybersixt.com/originals/roblox-rce-malicious-games"
+        },
+        {
+          "name": "Player.One, the first reports",
           "url": "https://www.player.one/roblox-players-warned-about-possible-windows-exploit-after-reports-stolen-accounts-164992"
         }
       ],
-      "audience": "People who play Roblox on Windows, mainly anyone who joined an unfamiliar game after an invitation from a stranger. Other PCs are not affected.",
-      "action": "Ignore playtest invitations from strangers and turn on two-step verification. If your account shows activity that is not yours, scan the PC and change the password from another device.",
+      "audience": "People who joined an unfamiliar Roblox game on a Windows PC from December 26 to 29, often after an invitation to test it. Other PCs are not affected.",
+      "action": "Update Roblox and turn on two-step verification. If you joined such a game, scan the PC, change your Roblox password from another device and check your items and purchases since December 26.",
       "expires": "2027-01-28"
     },
     {
@@ -454,61 +458,6 @@
       "audience": "Anyone who downloaded G.SKILL software, such as its RGB lighting or keyboard tools, from G.SKILL's website since late November. Other PCs are not affected.",
       "action": "If you installed G.SKILL software downloaded since late November, run a full antivirus scan and change your passwords from another device.",
       "expires": "2027-01-03"
-    },
-    {
-      "id": "2026-12-02-windows-pxhlpa64-driver-no-boot",
-      "date": "2026-12-02",
-      "kind": "problem",
-      "category": "stability",
-      "status": "confirmed",
-      "headline": "Old disc-burning software can stop Windows from starting after the November 2026 updates",
-      "summary": "Microsoft confirms that since the November 10 updates some PCs restart over and over, stop at the Windows logo or open the recovery screen when virtualization-based security (VBS) is on and the PxHlpa64.sys driver is version 3.1.16 or older, which comes with older Roxio, Corel, Sonic or Photoshop Elements software. Microsoft's December 8 update fixes it.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "Windows release health, Windows 11 25H2",
-          "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2"
-        },
-        {
-          "name": "Windows release health, Windows 11 24H2",
-          "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2"
-        },
-        {
-          "name": "Microsoft Support, KB5135566",
-          "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update"
-        }
-      ],
-      "expires": "2027-01-01",
-      "fixed_in": {
-        "windows_builds": [
-          "26100.10248",
-          "26200.10248",
-          "26300.10248"
-        ]
-      }
-    },
-    {
-      "id": "2026-12-01-fake-game-cheats-hugging-face-github",
-      "date": "2026-12-01",
-      "kind": "problem",
-      "category": "security",
-      "status": "reported",
-      "headline": "Thousands of fake game cheat pages on Hugging Face and GitHub lead to password-stealing malware",
-      "summary": "Security firm JFrog found 3,501 Hugging Face pages tied to 1,559 GitHub repositories promoting supposed game cheats and tools. The one it followed, a Roblox script, led to a Windows program built to take browser passwords, cookies, Steam and Roblox sessions and screenshots. Hugging Face has disabled its pages, JFrog says. How many people were hit is not known.",
-      "applies": [],
-      "sources": [
-        {
-          "name": "JFrog Security Research",
-          "url": "https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/"
-        },
-        {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
-        }
-      ],
-      "audience": "Anyone who ran a game cheat, script or bot from such a page, or pasted a command it gave. Other PCs are not affected.",
-      "action": "Never paste commands a website asks you to run. If you ran one, scan the PC, then change your passwords, sign out of all sessions and turn on two-factor sign-in from a different device.",
-      "expires": "2026-12-31"
     }
   ]
 }
